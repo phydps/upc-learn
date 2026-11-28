@@ -1,0 +1,14 @@
+/Users/hoyeepang/upc-learn/Day10Exception/obj/Debug/net10.0/Day10Exception.GeneratedMSBuildEditorConfig.editorconfig
+/Users/hoyeepang/upc-learn/Day10Exception/obj/Debug/net10.0/Day10Exception.AssemblyInfoInputs.cache
+/Users/hoyeepang/upc-learn/Day10Exception/obj/Debug/net10.0/Day10Exception.AssemblyInfo.cs
+/Users/hoyeepang/upc-learn/Day10Exception/obj/Debug/net10.0/Day10Exception.csproj.CoreCompileInputs.cache
+/Users/hoyeepang/upc-learn/Day10Exception/bin/Debug/net10.0/Day10Exception
+/Users/hoyeepang/upc-learn/Day10Exception/bin/Debug/net10.0/Day10Exception.deps.json
+/Users/hoyeepang/upc-learn/Day10Exception/bin/Debug/net10.0/Day10Exception.runtimeconfig.json
+/Users/hoyeepang/upc-learn/Day10Exception/bin/Debug/net10.0/Day10Exception.dll
+/Users/hoyeepang/upc-learn/Day10Exception/bin/Debug/net10.0/Day10Exception.pdb
+/Users/hoyeepang/upc-learn/Day10Exception/obj/Debug/net10.0/Day10Exception.dll
+/Users/hoyeepang/upc-learn/Day10Exception/obj/Debug/net10.0/refint/Day10Exception.dll
+/Users/hoyeepang/upc-learn/Day10Exception/obj/Debug/net10.0/Day10Exception.pdb
+/Users/hoyeepang/upc-learn/Day10Exception/obj/Debug/net10.0/Day10Exception.genruntimeconfig.cache
+/Users/hoyeepang/upc-learn/Day10Exception/obj/Debug/net10.0/ref/Day10Exception.dll

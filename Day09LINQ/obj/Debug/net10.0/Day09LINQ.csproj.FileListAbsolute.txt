@@ -1,0 +1,14 @@
+/Users/hoyeepang/upc-learn/Day09LINQ/bin/Debug/net10.0/Day09LINQ
+/Users/hoyeepang/upc-learn/Day09LINQ/bin/Debug/net10.0/Day09LINQ.deps.json
+/Users/hoyeepang/upc-learn/Day09LINQ/bin/Debug/net10.0/Day09LINQ.runtimeconfig.json
+/Users/hoyeepang/upc-learn/Day09LINQ/bin/Debug/net10.0/Day09LINQ.dll
+/Users/hoyeepang/upc-learn/Day09LINQ/bin/Debug/net10.0/Day09LINQ.pdb
+/Users/hoyeepang/upc-learn/Day09LINQ/obj/Debug/net10.0/Day09LINQ.GeneratedMSBuildEditorConfig.editorconfig
+/Users/hoyeepang/upc-learn/Day09LINQ/obj/Debug/net10.0/Day09LINQ.AssemblyInfoInputs.cache
+/Users/hoyeepang/upc-learn/Day09LINQ/obj/Debug/net10.0/Day09LINQ.AssemblyInfo.cs
+/Users/hoyeepang/upc-learn/Day09LINQ/obj/Debug/net10.0/Day09LINQ.csproj.CoreCompileInputs.cache
+/Users/hoyeepang/upc-learn/Day09LINQ/obj/Debug/net10.0/Day09LINQ.dll
+/Users/hoyeepang/upc-learn/Day09LINQ/obj/Debug/net10.0/refint/Day09LINQ.dll
+/Users/hoyeepang/upc-learn/Day09LINQ/obj/Debug/net10.0/Day09LINQ.pdb
+/Users/hoyeepang/upc-learn/Day09LINQ/obj/Debug/net10.0/Day09LINQ.genruntimeconfig.cache
+/Users/hoyeepang/upc-learn/Day09LINQ/obj/Debug/net10.0/ref/Day09LINQ.dll

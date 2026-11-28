@@ -1,0 +1,14 @@
+/Users/hoyeepang/upc-learn/Day01/obj/Debug/net10.0/Day01.GeneratedMSBuildEditorConfig.editorconfig
+/Users/hoyeepang/upc-learn/Day01/obj/Debug/net10.0/Day01.AssemblyInfoInputs.cache
+/Users/hoyeepang/upc-learn/Day01/obj/Debug/net10.0/Day01.AssemblyInfo.cs
+/Users/hoyeepang/upc-learn/Day01/obj/Debug/net10.0/Day01.csproj.CoreCompileInputs.cache
+/Users/hoyeepang/upc-learn/Day01/bin/Debug/net10.0/Day01
+/Users/hoyeepang/upc-learn/Day01/bin/Debug/net10.0/Day01.deps.json
+/Users/hoyeepang/upc-learn/Day01/bin/Debug/net10.0/Day01.runtimeconfig.json
+/Users/hoyeepang/upc-learn/Day01/bin/Debug/net10.0/Day01.dll
+/Users/hoyeepang/upc-learn/Day01/bin/Debug/net10.0/Day01.pdb
+/Users/hoyeepang/upc-learn/Day01/obj/Debug/net10.0/Day01.dll
+/Users/hoyeepang/upc-learn/Day01/obj/Debug/net10.0/refint/Day01.dll
+/Users/hoyeepang/upc-learn/Day01/obj/Debug/net10.0/Day01.pdb
+/Users/hoyeepang/upc-learn/Day01/obj/Debug/net10.0/Day01.genruntimeconfig.cache
+/Users/hoyeepang/upc-learn/Day01/obj/Debug/net10.0/ref/Day01.dll
