@@ -1,0 +1,2522 @@
+[
+  {
+    "Time": "2026-11-30T14:40:33.851985+08:00",
+    "DeviceId": 0,
+    "DeviceName": "设备-00",
+    "Temperature": 189.8,
+    "Pressure": 12.7,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:33.852079+08:00",
+    "DeviceId": 1,
+    "DeviceName": "设备-01",
+    "Temperature": 75.1,
+    "Pressure": 10.8,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:33.85208+08:00",
+    "DeviceId": 2,
+    "DeviceName": "设备-02",
+    "Temperature": 133,
+    "Pressure": 5.7,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:33.852082+08:00",
+    "DeviceId": 3,
+    "DeviceName": "设备-03",
+    "Temperature": 111.4,
+    "Pressure": 10.9,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:33.852095+08:00",
+    "DeviceId": 4,
+    "DeviceName": "设备-04",
+    "Temperature": 203.9,
+    "Pressure": 5,
+    "Alarm": "⚠报警"
+  },
+  {
+    "Time": "2026-11-30T14:40:33.852097+08:00",
+    "DeviceId": 5,
+    "DeviceName": "设备-05",
+    "Temperature": 189.6,
+    "Pressure": 13.4,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:33.852098+08:00",
+    "DeviceId": 6,
+    "DeviceName": "设备-06",
+    "Temperature": 187.2,
+    "Pressure": 13.6,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:33.852099+08:00",
+    "DeviceId": 7,
+    "DeviceName": "设备-07",
+    "Temperature": 138.9,
+    "Pressure": 13.9,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:33.8521+08:00",
+    "DeviceId": 8,
+    "DeviceName": "设备-08",
+    "Temperature": 146.9,
+    "Pressure": 11.9,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:33.852102+08:00",
+    "DeviceId": 9,
+    "DeviceName": "设备-09",
+    "Temperature": 211.7,
+    "Pressure": 10,
+    "Alarm": "⚠报警"
+  },
+  {
+    "Time": "2026-11-30T14:40:33.852103+08:00",
+    "DeviceId": 10,
+    "DeviceName": "设备-10",
+    "Temperature": 173.3,
+    "Pressure": 13.9,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:33.852104+08:00",
+    "DeviceId": 11,
+    "DeviceName": "设备-11",
+    "Temperature": 67.1,
+    "Pressure": 12.6,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:33.852105+08:00",
+    "DeviceId": 12,
+    "DeviceName": "设备-12",
+    "Temperature": 149.9,
+    "Pressure": 5.5,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:33.852106+08:00",
+    "DeviceId": 13,
+    "DeviceName": "设备-13",
+    "Temperature": 158.6,
+    "Pressure": 7.3,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:33.852108+08:00",
+    "DeviceId": 14,
+    "DeviceName": "设备-14",
+    "Temperature": 219.4,
+    "Pressure": 12.6,
+    "Alarm": "⚠报警"
+  },
+  {
+    "Time": "2026-11-30T14:40:33.852109+08:00",
+    "DeviceId": 15,
+    "DeviceName": "设备-15",
+    "Temperature": 182,
+    "Pressure": 7.6,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:33.85211+08:00",
+    "DeviceId": 16,
+    "DeviceName": "设备-16",
+    "Temperature": 110.4,
+    "Pressure": 9.1,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:33.852111+08:00",
+    "DeviceId": 17,
+    "DeviceName": "设备-17",
+    "Temperature": 82.9,
+    "Pressure": 5.1,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:33.852112+08:00",
+    "DeviceId": 18,
+    "DeviceName": "设备-18",
+    "Temperature": 151.8,
+    "Pressure": 13.8,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:33.852113+08:00",
+    "DeviceId": 19,
+    "DeviceName": "设备-19",
+    "Temperature": 83.4,
+    "Pressure": 7.4,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:33.852114+08:00",
+    "DeviceId": 20,
+    "DeviceName": "设备-20",
+    "Temperature": 74.4,
+    "Pressure": 12.5,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:35.855303+08:00",
+    "DeviceId": 0,
+    "DeviceName": "设备-00",
+    "Temperature": 164.7,
+    "Pressure": 9.4,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:35.855316+08:00",
+    "DeviceId": 1,
+    "DeviceName": "设备-01",
+    "Temperature": 140.5,
+    "Pressure": 6.7,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:35.855322+08:00",
+    "DeviceId": 2,
+    "DeviceName": "设备-02",
+    "Temperature": 146.8,
+    "Pressure": 5.2,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:35.855339+08:00",
+    "DeviceId": 3,
+    "DeviceName": "设备-03",
+    "Temperature": 140.2,
+    "Pressure": 14.1,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:35.855348+08:00",
+    "DeviceId": 4,
+    "DeviceName": "设备-04",
+    "Temperature": 173.8,
+    "Pressure": 5.7,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:35.855359+08:00",
+    "DeviceId": 5,
+    "DeviceName": "设备-05",
+    "Temperature": 201,
+    "Pressure": 10.5,
+    "Alarm": "⚠报警"
+  },
+  {
+    "Time": "2026-11-30T14:40:35.855367+08:00",
+    "DeviceId": 6,
+    "DeviceName": "设备-06",
+    "Temperature": 114.5,
+    "Pressure": 8.4,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:35.855376+08:00",
+    "DeviceId": 7,
+    "DeviceName": "设备-07",
+    "Temperature": 134.5,
+    "Pressure": 11.3,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:35.855411+08:00",
+    "DeviceId": 8,
+    "DeviceName": "设备-08",
+    "Temperature": 217.5,
+    "Pressure": 13.5,
+    "Alarm": "⚠报警"
+  },
+  {
+    "Time": "2026-11-30T14:40:35.855418+08:00",
+    "DeviceId": 9,
+    "DeviceName": "设备-09",
+    "Temperature": 96.4,
+    "Pressure": 6.5,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:35.855424+08:00",
+    "DeviceId": 10,
+    "DeviceName": "设备-10",
+    "Temperature": 118.7,
+    "Pressure": 12.6,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:35.85543+08:00",
+    "DeviceId": 11,
+    "DeviceName": "设备-11",
+    "Temperature": 93.2,
+    "Pressure": 10.5,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:35.855443+08:00",
+    "DeviceId": 12,
+    "DeviceName": "设备-12",
+    "Temperature": 161.2,
+    "Pressure": 10.4,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:35.855451+08:00",
+    "DeviceId": 13,
+    "DeviceName": "设备-13",
+    "Temperature": 159.2,
+    "Pressure": 6,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:35.855488+08:00",
+    "DeviceId": 14,
+    "DeviceName": "设备-14",
+    "Temperature": 111.3,
+    "Pressure": 11,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:35.855496+08:00",
+    "DeviceId": 15,
+    "DeviceName": "设备-15",
+    "Temperature": 204.3,
+    "Pressure": 6.6,
+    "Alarm": "⚠报警"
+  },
+  {
+    "Time": "2026-11-30T14:40:35.855501+08:00",
+    "DeviceId": 16,
+    "DeviceName": "设备-16",
+    "Temperature": 149.1,
+    "Pressure": 9.9,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:35.855507+08:00",
+    "DeviceId": 17,
+    "DeviceName": "设备-17",
+    "Temperature": 146.3,
+    "Pressure": 10.7,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:35.855513+08:00",
+    "DeviceId": 18,
+    "DeviceName": "设备-18",
+    "Temperature": 192.8,
+    "Pressure": 10,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:35.85552+08:00",
+    "DeviceId": 19,
+    "DeviceName": "设备-19",
+    "Temperature": 194,
+    "Pressure": 14.8,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:35.855526+08:00",
+    "DeviceId": 20,
+    "DeviceName": "设备-20",
+    "Temperature": 88.4,
+    "Pressure": 12.8,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:37.857222+08:00",
+    "DeviceId": 0,
+    "DeviceName": "设备-00",
+    "Temperature": 69.4,
+    "Pressure": 5.3,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:37.857243+08:00",
+    "DeviceId": 1,
+    "DeviceName": "设备-01",
+    "Temperature": 215.6,
+    "Pressure": 5.6,
+    "Alarm": "⚠报警"
+  },
+  {
+    "Time": "2026-11-30T14:40:37.857256+08:00",
+    "DeviceId": 2,
+    "DeviceName": "设备-02",
+    "Temperature": 200.3,
+    "Pressure": 10.9,
+    "Alarm": "⚠报警"
+  },
+  {
+    "Time": "2026-11-30T14:40:37.857265+08:00",
+    "DeviceId": 3,
+    "DeviceName": "设备-03",
+    "Temperature": 198.7,
+    "Pressure": 11.5,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:37.857273+08:00",
+    "DeviceId": 4,
+    "DeviceName": "设备-04",
+    "Temperature": 95.4,
+    "Pressure": 7.7,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:37.857284+08:00",
+    "DeviceId": 5,
+    "DeviceName": "设备-05",
+    "Temperature": 125.4,
+    "Pressure": 9.5,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:37.857341+08:00",
+    "DeviceId": 6,
+    "DeviceName": "设备-06",
+    "Temperature": 130.3,
+    "Pressure": 10.8,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:37.857353+08:00",
+    "DeviceId": 7,
+    "DeviceName": "设备-07",
+    "Temperature": 169.2,
+    "Pressure": 13.7,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:37.85738+08:00",
+    "DeviceId": 8,
+    "DeviceName": "设备-08",
+    "Temperature": 90.3,
+    "Pressure": 10.8,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:37.857391+08:00",
+    "DeviceId": 9,
+    "DeviceName": "设备-09",
+    "Temperature": 67.5,
+    "Pressure": 10.2,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:37.857399+08:00",
+    "DeviceId": 10,
+    "DeviceName": "设备-10",
+    "Temperature": 104.7,
+    "Pressure": 7.5,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:37.857407+08:00",
+    "DeviceId": 11,
+    "DeviceName": "设备-11",
+    "Temperature": 165.7,
+    "Pressure": 10.8,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:37.857426+08:00",
+    "DeviceId": 12,
+    "DeviceName": "设备-12",
+    "Temperature": 113.6,
+    "Pressure": 9,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:37.857435+08:00",
+    "DeviceId": 13,
+    "DeviceName": "设备-13",
+    "Temperature": 95.5,
+    "Pressure": 5.4,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:37.85747+08:00",
+    "DeviceId": 14,
+    "DeviceName": "设备-14",
+    "Temperature": 82,
+    "Pressure": 5.1,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:37.85748+08:00",
+    "DeviceId": 15,
+    "DeviceName": "设备-15",
+    "Temperature": 211.1,
+    "Pressure": 7.5,
+    "Alarm": "⚠报警"
+  },
+  {
+    "Time": "2026-11-30T14:40:37.857488+08:00",
+    "DeviceId": 16,
+    "DeviceName": "设备-16",
+    "Temperature": 108.3,
+    "Pressure": 13.8,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:37.857495+08:00",
+    "DeviceId": 17,
+    "DeviceName": "设备-17",
+    "Temperature": 110.6,
+    "Pressure": 6.4,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:37.857504+08:00",
+    "DeviceId": 18,
+    "DeviceName": "设备-18",
+    "Temperature": 82.1,
+    "Pressure": 5.4,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:37.857512+08:00",
+    "DeviceId": 19,
+    "DeviceName": "设备-19",
+    "Temperature": 105.8,
+    "Pressure": 6.2,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:37.85752+08:00",
+    "DeviceId": 20,
+    "DeviceName": "设备-20",
+    "Temperature": 120.8,
+    "Pressure": 12.7,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:39.858618+08:00",
+    "DeviceId": 0,
+    "DeviceName": "设备-00",
+    "Temperature": 79.2,
+    "Pressure": 11.4,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:39.858621+08:00",
+    "DeviceId": 1,
+    "DeviceName": "设备-01",
+    "Temperature": 204.4,
+    "Pressure": 14.6,
+    "Alarm": "⚠报警"
+  },
+  {
+    "Time": "2026-11-30T14:40:39.858624+08:00",
+    "DeviceId": 2,
+    "DeviceName": "设备-02",
+    "Temperature": 189.7,
+    "Pressure": 11.4,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:39.858626+08:00",
+    "DeviceId": 3,
+    "DeviceName": "设备-03",
+    "Temperature": 158.6,
+    "Pressure": 7,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:39.858627+08:00",
+    "DeviceId": 4,
+    "DeviceName": "设备-04",
+    "Temperature": 93.7,
+    "Pressure": 8.5,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:39.858628+08:00",
+    "DeviceId": 5,
+    "DeviceName": "设备-05",
+    "Temperature": 156.6,
+    "Pressure": 14.3,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:39.858629+08:00",
+    "DeviceId": 6,
+    "DeviceName": "设备-06",
+    "Temperature": 94,
+    "Pressure": 14.1,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:39.85863+08:00",
+    "DeviceId": 7,
+    "DeviceName": "设备-07",
+    "Temperature": 92.9,
+    "Pressure": 14,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:39.858631+08:00",
+    "DeviceId": 8,
+    "DeviceName": "设备-08",
+    "Temperature": 129.9,
+    "Pressure": 10.5,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:39.858632+08:00",
+    "DeviceId": 9,
+    "DeviceName": "设备-09",
+    "Temperature": 169.1,
+    "Pressure": 9.9,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:39.858633+08:00",
+    "DeviceId": 10,
+    "DeviceName": "设备-10",
+    "Temperature": 111,
+    "Pressure": 6.2,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:39.858634+08:00",
+    "DeviceId": 11,
+    "DeviceName": "设备-11",
+    "Temperature": 83.8,
+    "Pressure": 11.1,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:39.858635+08:00",
+    "DeviceId": 12,
+    "DeviceName": "设备-12",
+    "Temperature": 105.4,
+    "Pressure": 5.7,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:39.858636+08:00",
+    "DeviceId": 13,
+    "DeviceName": "设备-13",
+    "Temperature": 129.5,
+    "Pressure": 9.3,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:39.858637+08:00",
+    "DeviceId": 14,
+    "DeviceName": "设备-14",
+    "Temperature": 118.4,
+    "Pressure": 6.8,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:39.858638+08:00",
+    "DeviceId": 15,
+    "DeviceName": "设备-15",
+    "Temperature": 126.1,
+    "Pressure": 8.5,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:39.858639+08:00",
+    "DeviceId": 16,
+    "DeviceName": "设备-16",
+    "Temperature": 70.6,
+    "Pressure": 13.9,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:39.85864+08:00",
+    "DeviceId": 17,
+    "DeviceName": "设备-17",
+    "Temperature": 103.7,
+    "Pressure": 12,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:39.858641+08:00",
+    "DeviceId": 18,
+    "DeviceName": "设备-18",
+    "Temperature": 116.1,
+    "Pressure": 10.9,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:39.858642+08:00",
+    "DeviceId": 19,
+    "DeviceName": "设备-19",
+    "Temperature": 117.4,
+    "Pressure": 7,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:39.858643+08:00",
+    "DeviceId": 20,
+    "DeviceName": "设备-20",
+    "Temperature": 138.5,
+    "Pressure": 9.4,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:41.859987+08:00",
+    "DeviceId": 0,
+    "DeviceName": "设备-00",
+    "Temperature": 82.5,
+    "Pressure": 12.3,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:41.859997+08:00",
+    "DeviceId": 1,
+    "DeviceName": "设备-01",
+    "Temperature": 101.8,
+    "Pressure": 10,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:41.860021+08:00",
+    "DeviceId": 2,
+    "DeviceName": "设备-02",
+    "Temperature": 115.4,
+    "Pressure": 13.9,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:41.860026+08:00",
+    "DeviceId": 3,
+    "DeviceName": "设备-03",
+    "Temperature": 136.7,
+    "Pressure": 8.8,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:41.860065+08:00",
+    "DeviceId": 4,
+    "DeviceName": "设备-04",
+    "Temperature": 133.2,
+    "Pressure": 9.7,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:41.860071+08:00",
+    "DeviceId": 5,
+    "DeviceName": "设备-05",
+    "Temperature": 188.3,
+    "Pressure": 9.3,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:41.860126+08:00",
+    "DeviceId": 6,
+    "DeviceName": "设备-06",
+    "Temperature": 108.9,
+    "Pressure": 12.9,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:41.860132+08:00",
+    "DeviceId": 7,
+    "DeviceName": "设备-07",
+    "Temperature": 86.1,
+    "Pressure": 5.1,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:41.86014+08:00",
+    "DeviceId": 8,
+    "DeviceName": "设备-08",
+    "Temperature": 89.8,
+    "Pressure": 12.7,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:41.860148+08:00",
+    "DeviceId": 9,
+    "DeviceName": "设备-09",
+    "Temperature": 200,
+    "Pressure": 12.6,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:41.860154+08:00",
+    "DeviceId": 10,
+    "DeviceName": "设备-10",
+    "Temperature": 193.3,
+    "Pressure": 8.6,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:41.860159+08:00",
+    "DeviceId": 11,
+    "DeviceName": "设备-11",
+    "Temperature": 117.7,
+    "Pressure": 5.7,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:41.860165+08:00",
+    "DeviceId": 12,
+    "DeviceName": "设备-12",
+    "Temperature": 84.4,
+    "Pressure": 9.9,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:41.86017+08:00",
+    "DeviceId": 13,
+    "DeviceName": "设备-13",
+    "Temperature": 140.9,
+    "Pressure": 8.7,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:41.860175+08:00",
+    "DeviceId": 14,
+    "DeviceName": "设备-14",
+    "Temperature": 188.3,
+    "Pressure": 7.1,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:41.860181+08:00",
+    "DeviceId": 15,
+    "DeviceName": "设备-15",
+    "Temperature": 176.4,
+    "Pressure": 7.6,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:41.860186+08:00",
+    "DeviceId": 16,
+    "DeviceName": "设备-16",
+    "Temperature": 128.6,
+    "Pressure": 7.1,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:41.860196+08:00",
+    "DeviceId": 17,
+    "DeviceName": "设备-17",
+    "Temperature": 203.9,
+    "Pressure": 12.9,
+    "Alarm": "⚠报警"
+  },
+  {
+    "Time": "2026-11-30T14:40:41.860202+08:00",
+    "DeviceId": 18,
+    "DeviceName": "设备-18",
+    "Temperature": 164.6,
+    "Pressure": 13.9,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:41.860208+08:00",
+    "DeviceId": 19,
+    "DeviceName": "设备-19",
+    "Temperature": 102.6,
+    "Pressure": 9.9,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:41.860213+08:00",
+    "DeviceId": 20,
+    "DeviceName": "设备-20",
+    "Temperature": 167.5,
+    "Pressure": 6.9,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:43.861193+08:00",
+    "DeviceId": 0,
+    "DeviceName": "设备-00",
+    "Temperature": 86.4,
+    "Pressure": 8,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:43.861201+08:00",
+    "DeviceId": 1,
+    "DeviceName": "设备-01",
+    "Temperature": 173.4,
+    "Pressure": 14.4,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:43.861206+08:00",
+    "DeviceId": 2,
+    "DeviceName": "设备-02",
+    "Temperature": 91.6,
+    "Pressure": 12.9,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:43.861211+08:00",
+    "DeviceId": 3,
+    "DeviceName": "设备-03",
+    "Temperature": 120.4,
+    "Pressure": 9.9,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:43.861216+08:00",
+    "DeviceId": 4,
+    "DeviceName": "设备-04",
+    "Temperature": 74.7,
+    "Pressure": 7.6,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:43.861221+08:00",
+    "DeviceId": 5,
+    "DeviceName": "设备-05",
+    "Temperature": 198.9,
+    "Pressure": 10.8,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:43.861225+08:00",
+    "DeviceId": 6,
+    "DeviceName": "设备-06",
+    "Temperature": 102.5,
+    "Pressure": 7.3,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:43.86123+08:00",
+    "DeviceId": 7,
+    "DeviceName": "设备-07",
+    "Temperature": 68.7,
+    "Pressure": 13.2,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:43.861234+08:00",
+    "DeviceId": 8,
+    "DeviceName": "设备-08",
+    "Temperature": 70.6,
+    "Pressure": 7.1,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:43.861239+08:00",
+    "DeviceId": 9,
+    "DeviceName": "设备-09",
+    "Temperature": 99.1,
+    "Pressure": 11.2,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:43.861243+08:00",
+    "DeviceId": 10,
+    "DeviceName": "设备-10",
+    "Temperature": 89.8,
+    "Pressure": 12.9,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:43.861248+08:00",
+    "DeviceId": 11,
+    "DeviceName": "设备-11",
+    "Temperature": 98.3,
+    "Pressure": 8.1,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:43.861252+08:00",
+    "DeviceId": 12,
+    "DeviceName": "设备-12",
+    "Temperature": 148,
+    "Pressure": 8.8,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:43.861256+08:00",
+    "DeviceId": 13,
+    "DeviceName": "设备-13",
+    "Temperature": 98.1,
+    "Pressure": 8.9,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:43.861261+08:00",
+    "DeviceId": 14,
+    "DeviceName": "设备-14",
+    "Temperature": 143.4,
+    "Pressure": 7.1,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:43.861265+08:00",
+    "DeviceId": 15,
+    "DeviceName": "设备-15",
+    "Temperature": 88.1,
+    "Pressure": 12.7,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:43.861269+08:00",
+    "DeviceId": 16,
+    "DeviceName": "设备-16",
+    "Temperature": 88.3,
+    "Pressure": 12.5,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:43.861274+08:00",
+    "DeviceId": 17,
+    "DeviceName": "设备-17",
+    "Temperature": 76,
+    "Pressure": 13.6,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:43.861279+08:00",
+    "DeviceId": 18,
+    "DeviceName": "设备-18",
+    "Temperature": 174.2,
+    "Pressure": 8.9,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:43.861283+08:00",
+    "DeviceId": 19,
+    "DeviceName": "设备-19",
+    "Temperature": 187,
+    "Pressure": 9.2,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:43.861288+08:00",
+    "DeviceId": 20,
+    "DeviceName": "设备-20",
+    "Temperature": 116.1,
+    "Pressure": 5.4,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:45.86258+08:00",
+    "DeviceId": 0,
+    "DeviceName": "设备-00",
+    "Temperature": 68.8,
+    "Pressure": 5.9,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:45.862587+08:00",
+    "DeviceId": 1,
+    "DeviceName": "设备-01",
+    "Temperature": 99.8,
+    "Pressure": 6.2,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:45.862592+08:00",
+    "DeviceId": 2,
+    "DeviceName": "设备-02",
+    "Temperature": 167.6,
+    "Pressure": 6.2,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:45.862611+08:00",
+    "DeviceId": 3,
+    "DeviceName": "设备-03",
+    "Temperature": 70.1,
+    "Pressure": 12.6,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:45.862615+08:00",
+    "DeviceId": 4,
+    "DeviceName": "设备-04",
+    "Temperature": 93.2,
+    "Pressure": 14.5,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:45.86262+08:00",
+    "DeviceId": 5,
+    "DeviceName": "设备-05",
+    "Temperature": 87.7,
+    "Pressure": 12,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:45.86264+08:00",
+    "DeviceId": 6,
+    "DeviceName": "设备-06",
+    "Temperature": 112.7,
+    "Pressure": 11.6,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:45.862645+08:00",
+    "DeviceId": 7,
+    "DeviceName": "设备-07",
+    "Temperature": 154.4,
+    "Pressure": 7.4,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:45.86265+08:00",
+    "DeviceId": 8,
+    "DeviceName": "设备-08",
+    "Temperature": 161.9,
+    "Pressure": 12.5,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:45.862654+08:00",
+    "DeviceId": 9,
+    "DeviceName": "设备-09",
+    "Temperature": 91.9,
+    "Pressure": 8.5,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:45.862659+08:00",
+    "DeviceId": 10,
+    "DeviceName": "设备-10",
+    "Temperature": 103.7,
+    "Pressure": 10,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:45.862664+08:00",
+    "DeviceId": 11,
+    "DeviceName": "设备-11",
+    "Temperature": 158.9,
+    "Pressure": 7.6,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:45.862668+08:00",
+    "DeviceId": 12,
+    "DeviceName": "设备-12",
+    "Temperature": 151.2,
+    "Pressure": 10.4,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:45.862673+08:00",
+    "DeviceId": 13,
+    "DeviceName": "设备-13",
+    "Temperature": 123.9,
+    "Pressure": 7,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:45.862678+08:00",
+    "DeviceId": 14,
+    "DeviceName": "设备-14",
+    "Temperature": 88.5,
+    "Pressure": 13.3,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:45.862714+08:00",
+    "DeviceId": 15,
+    "DeviceName": "设备-15",
+    "Temperature": 216.2,
+    "Pressure": 8.4,
+    "Alarm": "⚠报警"
+  },
+  {
+    "Time": "2026-11-30T14:40:45.86272+08:00",
+    "DeviceId": 16,
+    "DeviceName": "设备-16",
+    "Temperature": 147.1,
+    "Pressure": 8.2,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:45.862725+08:00",
+    "DeviceId": 17,
+    "DeviceName": "设备-17",
+    "Temperature": 219,
+    "Pressure": 12.5,
+    "Alarm": "⚠报警"
+  },
+  {
+    "Time": "2026-11-30T14:40:45.862729+08:00",
+    "DeviceId": 18,
+    "DeviceName": "设备-18",
+    "Temperature": 139.9,
+    "Pressure": 12.7,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:45.862734+08:00",
+    "DeviceId": 19,
+    "DeviceName": "设备-19",
+    "Temperature": 130.1,
+    "Pressure": 13.2,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:40:45.862738+08:00",
+    "DeviceId": 20,
+    "DeviceName": "设备-20",
+    "Temperature": 205,
+    "Pressure": 14.2,
+    "Alarm": "⚠报警"
+  },
+  {
+    "Time": "2026-11-30T14:41:03.873847+08:00",
+    "DeviceId": 0,
+    "DeviceName": "设备-00",
+    "Temperature": 128.9,
+    "Pressure": 10.4,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:03.873855+08:00",
+    "DeviceId": 1,
+    "DeviceName": "设备-01",
+    "Temperature": 193.8,
+    "Pressure": 5.3,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:03.87386+08:00",
+    "DeviceId": 2,
+    "DeviceName": "设备-02",
+    "Temperature": 107.8,
+    "Pressure": 9.1,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:03.873865+08:00",
+    "DeviceId": 3,
+    "DeviceName": "设备-03",
+    "Temperature": 195.4,
+    "Pressure": 7.6,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:03.873869+08:00",
+    "DeviceId": 4,
+    "DeviceName": "设备-04",
+    "Temperature": 94.8,
+    "Pressure": 5.8,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:03.873874+08:00",
+    "DeviceId": 5,
+    "DeviceName": "设备-05",
+    "Temperature": 122.9,
+    "Pressure": 8.6,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:03.873878+08:00",
+    "DeviceId": 6,
+    "DeviceName": "设备-06",
+    "Temperature": 78.5,
+    "Pressure": 10.9,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:03.873883+08:00",
+    "DeviceId": 7,
+    "DeviceName": "设备-07",
+    "Temperature": 78.2,
+    "Pressure": 10.4,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:03.873887+08:00",
+    "DeviceId": 8,
+    "DeviceName": "设备-08",
+    "Temperature": 194.8,
+    "Pressure": 14.7,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:03.873892+08:00",
+    "DeviceId": 9,
+    "DeviceName": "设备-09",
+    "Temperature": 122,
+    "Pressure": 8.6,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:03.873896+08:00",
+    "DeviceId": 10,
+    "DeviceName": "设备-10",
+    "Temperature": 149.1,
+    "Pressure": 11.9,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:03.873901+08:00",
+    "DeviceId": 11,
+    "DeviceName": "设备-11",
+    "Temperature": 186.9,
+    "Pressure": 10.4,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:03.873912+08:00",
+    "DeviceId": 12,
+    "DeviceName": "设备-12",
+    "Temperature": 219.9,
+    "Pressure": 13,
+    "Alarm": "⚠报警"
+  },
+  {
+    "Time": "2026-11-30T14:41:03.873916+08:00",
+    "DeviceId": 13,
+    "DeviceName": "设备-13",
+    "Temperature": 102.1,
+    "Pressure": 11.4,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:03.873922+08:00",
+    "DeviceId": 14,
+    "DeviceName": "设备-14",
+    "Temperature": 210.2,
+    "Pressure": 12,
+    "Alarm": "⚠报警"
+  },
+  {
+    "Time": "2026-11-30T14:41:03.873927+08:00",
+    "DeviceId": 15,
+    "DeviceName": "设备-15",
+    "Temperature": 206.5,
+    "Pressure": 11,
+    "Alarm": "⚠报警"
+  },
+  {
+    "Time": "2026-11-30T14:41:03.873931+08:00",
+    "DeviceId": 16,
+    "DeviceName": "设备-16",
+    "Temperature": 163.3,
+    "Pressure": 12.6,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:03.873935+08:00",
+    "DeviceId": 17,
+    "DeviceName": "设备-17",
+    "Temperature": 145.2,
+    "Pressure": 13.4,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:03.87394+08:00",
+    "DeviceId": 18,
+    "DeviceName": "设备-18",
+    "Temperature": 136,
+    "Pressure": 11.4,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:03.873944+08:00",
+    "DeviceId": 19,
+    "DeviceName": "设备-19",
+    "Temperature": 93.4,
+    "Pressure": 7,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:03.873949+08:00",
+    "DeviceId": 20,
+    "DeviceName": "设备-20",
+    "Temperature": 177.6,
+    "Pressure": 7.4,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:05.87534+08:00",
+    "DeviceId": 0,
+    "DeviceName": "设备-00",
+    "Temperature": 162.8,
+    "Pressure": 10.4,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:05.875348+08:00",
+    "DeviceId": 1,
+    "DeviceName": "设备-01",
+    "Temperature": 81.7,
+    "Pressure": 6.3,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:05.875352+08:00",
+    "DeviceId": 2,
+    "DeviceName": "设备-02",
+    "Temperature": 172,
+    "Pressure": 5.3,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:05.875357+08:00",
+    "DeviceId": 3,
+    "DeviceName": "设备-03",
+    "Temperature": 94.9,
+    "Pressure": 6.1,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:05.875364+08:00",
+    "DeviceId": 4,
+    "DeviceName": "设备-04",
+    "Temperature": 69.9,
+    "Pressure": 11.7,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:05.875369+08:00",
+    "DeviceId": 5,
+    "DeviceName": "设备-05",
+    "Temperature": 87.8,
+    "Pressure": 6.8,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:05.875412+08:00",
+    "DeviceId": 6,
+    "DeviceName": "设备-06",
+    "Temperature": 152.7,
+    "Pressure": 11.7,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:05.875417+08:00",
+    "DeviceId": 7,
+    "DeviceName": "设备-07",
+    "Temperature": 145.3,
+    "Pressure": 14.3,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:05.875421+08:00",
+    "DeviceId": 8,
+    "DeviceName": "设备-08",
+    "Temperature": 187.5,
+    "Pressure": 6.6,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:05.875426+08:00",
+    "DeviceId": 9,
+    "DeviceName": "设备-09",
+    "Temperature": 100.8,
+    "Pressure": 7.7,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:05.87544+08:00",
+    "DeviceId": 10,
+    "DeviceName": "设备-10",
+    "Temperature": 212.8,
+    "Pressure": 11.5,
+    "Alarm": "⚠报警"
+  },
+  {
+    "Time": "2026-11-30T14:41:05.875445+08:00",
+    "DeviceId": 11,
+    "DeviceName": "设备-11",
+    "Temperature": 109.3,
+    "Pressure": 10,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:05.875449+08:00",
+    "DeviceId": 12,
+    "DeviceName": "设备-12",
+    "Temperature": 185.4,
+    "Pressure": 8.6,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:05.875454+08:00",
+    "DeviceId": 13,
+    "DeviceName": "设备-13",
+    "Temperature": 198.1,
+    "Pressure": 6.8,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:05.875458+08:00",
+    "DeviceId": 14,
+    "DeviceName": "设备-14",
+    "Temperature": 155.8,
+    "Pressure": 13.3,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:05.875463+08:00",
+    "DeviceId": 15,
+    "DeviceName": "设备-15",
+    "Temperature": 110.1,
+    "Pressure": 9.5,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:05.875468+08:00",
+    "DeviceId": 16,
+    "DeviceName": "设备-16",
+    "Temperature": 101.6,
+    "Pressure": 7.3,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:05.875472+08:00",
+    "DeviceId": 17,
+    "DeviceName": "设备-17",
+    "Temperature": 183.4,
+    "Pressure": 5.8,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:05.875476+08:00",
+    "DeviceId": 18,
+    "DeviceName": "设备-18",
+    "Temperature": 182.6,
+    "Pressure": 14.4,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:05.875481+08:00",
+    "DeviceId": 19,
+    "DeviceName": "设备-19",
+    "Temperature": 179.1,
+    "Pressure": 15,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:05.875486+08:00",
+    "DeviceId": 20,
+    "DeviceName": "设备-20",
+    "Temperature": 188.3,
+    "Pressure": 9,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:07.876179+08:00",
+    "DeviceId": 0,
+    "DeviceName": "设备-00",
+    "Temperature": 128.3,
+    "Pressure": 13.2,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:07.876187+08:00",
+    "DeviceId": 1,
+    "DeviceName": "设备-01",
+    "Temperature": 145.8,
+    "Pressure": 13.7,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:07.876192+08:00",
+    "DeviceId": 2,
+    "DeviceName": "设备-02",
+    "Temperature": 83.3,
+    "Pressure": 13.1,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:07.876197+08:00",
+    "DeviceId": 3,
+    "DeviceName": "设备-03",
+    "Temperature": 87.7,
+    "Pressure": 7,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:07.876209+08:00",
+    "DeviceId": 4,
+    "DeviceName": "设备-04",
+    "Temperature": 212.9,
+    "Pressure": 12,
+    "Alarm": "⚠报警"
+  },
+  {
+    "Time": "2026-11-30T14:41:07.876213+08:00",
+    "DeviceId": 5,
+    "DeviceName": "设备-05",
+    "Temperature": 207.6,
+    "Pressure": 14.8,
+    "Alarm": "⚠报警"
+  },
+  {
+    "Time": "2026-11-30T14:41:07.876218+08:00",
+    "DeviceId": 6,
+    "DeviceName": "设备-06",
+    "Temperature": 138.3,
+    "Pressure": 6.3,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:07.876223+08:00",
+    "DeviceId": 7,
+    "DeviceName": "设备-07",
+    "Temperature": 219.1,
+    "Pressure": 8.4,
+    "Alarm": "⚠报警"
+  },
+  {
+    "Time": "2026-11-30T14:41:07.876227+08:00",
+    "DeviceId": 8,
+    "DeviceName": "设备-08",
+    "Temperature": 71.1,
+    "Pressure": 9.7,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:07.876232+08:00",
+    "DeviceId": 9,
+    "DeviceName": "设备-09",
+    "Temperature": 170.8,
+    "Pressure": 12.6,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:07.876236+08:00",
+    "DeviceId": 10,
+    "DeviceName": "设备-10",
+    "Temperature": 165.1,
+    "Pressure": 14.5,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:07.876241+08:00",
+    "DeviceId": 11,
+    "DeviceName": "设备-11",
+    "Temperature": 171.2,
+    "Pressure": 14.2,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:07.876246+08:00",
+    "DeviceId": 12,
+    "DeviceName": "设备-12",
+    "Temperature": 167.2,
+    "Pressure": 11.5,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:07.876251+08:00",
+    "DeviceId": 13,
+    "DeviceName": "设备-13",
+    "Temperature": 61.9,
+    "Pressure": 6.7,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:07.876255+08:00",
+    "DeviceId": 14,
+    "DeviceName": "设备-14",
+    "Temperature": 83.4,
+    "Pressure": 14.3,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:07.876259+08:00",
+    "DeviceId": 15,
+    "DeviceName": "设备-15",
+    "Temperature": 149.5,
+    "Pressure": 14.5,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:07.876264+08:00",
+    "DeviceId": 16,
+    "DeviceName": "设备-16",
+    "Temperature": 152,
+    "Pressure": 6.4,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:07.876268+08:00",
+    "DeviceId": 17,
+    "DeviceName": "设备-17",
+    "Temperature": 79.9,
+    "Pressure": 11.2,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:07.876273+08:00",
+    "DeviceId": 18,
+    "DeviceName": "设备-18",
+    "Temperature": 96.5,
+    "Pressure": 6.4,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:07.876279+08:00",
+    "DeviceId": 19,
+    "DeviceName": "设备-19",
+    "Temperature": 63.5,
+    "Pressure": 8,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:07.876283+08:00",
+    "DeviceId": 20,
+    "DeviceName": "设备-20",
+    "Temperature": 198.4,
+    "Pressure": 14.8,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:09.877587+08:00",
+    "DeviceId": 0,
+    "DeviceName": "设备-00",
+    "Temperature": 187.3,
+    "Pressure": 7.1,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:09.877594+08:00",
+    "DeviceId": 1,
+    "DeviceName": "设备-01",
+    "Temperature": 79.2,
+    "Pressure": 6.1,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:09.877599+08:00",
+    "DeviceId": 2,
+    "DeviceName": "设备-02",
+    "Temperature": 136.7,
+    "Pressure": 12.7,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:09.877607+08:00",
+    "DeviceId": 3,
+    "DeviceName": "设备-03",
+    "Temperature": 132.2,
+    "Pressure": 5.4,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:09.877611+08:00",
+    "DeviceId": 4,
+    "DeviceName": "设备-04",
+    "Temperature": 166.6,
+    "Pressure": 7.3,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:09.877631+08:00",
+    "DeviceId": 5,
+    "DeviceName": "设备-05",
+    "Temperature": 201.7,
+    "Pressure": 13.6,
+    "Alarm": "⚠报警"
+  },
+  {
+    "Time": "2026-11-30T14:41:09.877636+08:00",
+    "DeviceId": 6,
+    "DeviceName": "设备-06",
+    "Temperature": 61.7,
+    "Pressure": 10.8,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:09.87764+08:00",
+    "DeviceId": 7,
+    "DeviceName": "设备-07",
+    "Temperature": 150.7,
+    "Pressure": 12.9,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:09.877645+08:00",
+    "DeviceId": 8,
+    "DeviceName": "设备-08",
+    "Temperature": 170.1,
+    "Pressure": 13.4,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:09.87765+08:00",
+    "DeviceId": 9,
+    "DeviceName": "设备-09",
+    "Temperature": 185.7,
+    "Pressure": 9.9,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:09.877654+08:00",
+    "DeviceId": 10,
+    "DeviceName": "设备-10",
+    "Temperature": 192.7,
+    "Pressure": 7.4,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:09.877659+08:00",
+    "DeviceId": 11,
+    "DeviceName": "设备-11",
+    "Temperature": 67.9,
+    "Pressure": 12,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:09.877664+08:00",
+    "DeviceId": 12,
+    "DeviceName": "设备-12",
+    "Temperature": 209.3,
+    "Pressure": 9.5,
+    "Alarm": "⚠报警"
+  },
+  {
+    "Time": "2026-11-30T14:41:09.877669+08:00",
+    "DeviceId": 13,
+    "DeviceName": "设备-13",
+    "Temperature": 207.4,
+    "Pressure": 11.6,
+    "Alarm": "⚠报警"
+  },
+  {
+    "Time": "2026-11-30T14:41:09.877674+08:00",
+    "DeviceId": 14,
+    "DeviceName": "设备-14",
+    "Temperature": 193.9,
+    "Pressure": 7.8,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:09.877678+08:00",
+    "DeviceId": 15,
+    "DeviceName": "设备-15",
+    "Temperature": 168.5,
+    "Pressure": 11,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:09.877683+08:00",
+    "DeviceId": 16,
+    "DeviceName": "设备-16",
+    "Temperature": 210.1,
+    "Pressure": 14.9,
+    "Alarm": "⚠报警"
+  },
+  {
+    "Time": "2026-11-30T14:41:09.877687+08:00",
+    "DeviceId": 17,
+    "DeviceName": "设备-17",
+    "Temperature": 63.6,
+    "Pressure": 13.7,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:09.877692+08:00",
+    "DeviceId": 18,
+    "DeviceName": "设备-18",
+    "Temperature": 209.4,
+    "Pressure": 5.7,
+    "Alarm": "⚠报警"
+  },
+  {
+    "Time": "2026-11-30T14:41:09.877697+08:00",
+    "DeviceId": 19,
+    "DeviceName": "设备-19",
+    "Temperature": 86.9,
+    "Pressure": 15,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:09.877702+08:00",
+    "DeviceId": 20,
+    "DeviceName": "设备-20",
+    "Temperature": 126.5,
+    "Pressure": 7.7,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:11.878589+08:00",
+    "DeviceId": 0,
+    "DeviceName": "设备-00",
+    "Temperature": 108.8,
+    "Pressure": 14.1,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:11.878607+08:00",
+    "DeviceId": 1,
+    "DeviceName": "设备-01",
+    "Temperature": 157.1,
+    "Pressure": 7.1,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:11.878613+08:00",
+    "DeviceId": 2,
+    "DeviceName": "设备-02",
+    "Temperature": 74.5,
+    "Pressure": 13.3,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:11.878619+08:00",
+    "DeviceId": 3,
+    "DeviceName": "设备-03",
+    "Temperature": 141.2,
+    "Pressure": 10.1,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:11.878624+08:00",
+    "DeviceId": 4,
+    "DeviceName": "设备-04",
+    "Temperature": 113.5,
+    "Pressure": 14.5,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:11.878711+08:00",
+    "DeviceId": 5,
+    "DeviceName": "设备-05",
+    "Temperature": 145.5,
+    "Pressure": 7.8,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:11.878724+08:00",
+    "DeviceId": 6,
+    "DeviceName": "设备-06",
+    "Temperature": 213.7,
+    "Pressure": 13.1,
+    "Alarm": "⚠报警"
+  },
+  {
+    "Time": "2026-11-30T14:41:11.878729+08:00",
+    "DeviceId": 7,
+    "DeviceName": "设备-07",
+    "Temperature": 120.7,
+    "Pressure": 12.2,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:11.878734+08:00",
+    "DeviceId": 8,
+    "DeviceName": "设备-08",
+    "Temperature": 93,
+    "Pressure": 7.4,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:11.878738+08:00",
+    "DeviceId": 9,
+    "DeviceName": "设备-09",
+    "Temperature": 109.6,
+    "Pressure": 6.5,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:11.878743+08:00",
+    "DeviceId": 10,
+    "DeviceName": "设备-10",
+    "Temperature": 112.2,
+    "Pressure": 8.5,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:11.878747+08:00",
+    "DeviceId": 11,
+    "DeviceName": "设备-11",
+    "Temperature": 63.7,
+    "Pressure": 9.7,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:11.878752+08:00",
+    "DeviceId": 12,
+    "DeviceName": "设备-12",
+    "Temperature": 186.8,
+    "Pressure": 6.1,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:11.878756+08:00",
+    "DeviceId": 13,
+    "DeviceName": "设备-13",
+    "Temperature": 182.9,
+    "Pressure": 14,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:11.878761+08:00",
+    "DeviceId": 14,
+    "DeviceName": "设备-14",
+    "Temperature": 153.7,
+    "Pressure": 11,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:11.878765+08:00",
+    "DeviceId": 15,
+    "DeviceName": "设备-15",
+    "Temperature": 96.7,
+    "Pressure": 12.7,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:11.87877+08:00",
+    "DeviceId": 16,
+    "DeviceName": "设备-16",
+    "Temperature": 218.2,
+    "Pressure": 14.5,
+    "Alarm": "⚠报警"
+  },
+  {
+    "Time": "2026-11-30T14:41:11.878774+08:00",
+    "DeviceId": 17,
+    "DeviceName": "设备-17",
+    "Temperature": 113.3,
+    "Pressure": 8,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:11.878779+08:00",
+    "DeviceId": 18,
+    "DeviceName": "设备-18",
+    "Temperature": 203.5,
+    "Pressure": 10.1,
+    "Alarm": "⚠报警"
+  },
+  {
+    "Time": "2026-11-30T14:41:11.878785+08:00",
+    "DeviceId": 19,
+    "DeviceName": "设备-19",
+    "Temperature": 104.5,
+    "Pressure": 7,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:11.87879+08:00",
+    "DeviceId": 20,
+    "DeviceName": "设备-20",
+    "Temperature": 151.3,
+    "Pressure": 11.4,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:13.879921+08:00",
+    "DeviceId": 0,
+    "DeviceName": "设备-00",
+    "Temperature": 66.5,
+    "Pressure": 10.5,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:13.879928+08:00",
+    "DeviceId": 1,
+    "DeviceName": "设备-01",
+    "Temperature": 170.6,
+    "Pressure": 9.8,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:13.879933+08:00",
+    "DeviceId": 2,
+    "DeviceName": "设备-02",
+    "Temperature": 186.5,
+    "Pressure": 9.6,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:13.879938+08:00",
+    "DeviceId": 3,
+    "DeviceName": "设备-03",
+    "Temperature": 134.3,
+    "Pressure": 9.3,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:13.879975+08:00",
+    "DeviceId": 4,
+    "DeviceName": "设备-04",
+    "Temperature": 172.7,
+    "Pressure": 10.3,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:13.879986+08:00",
+    "DeviceId": 5,
+    "DeviceName": "设备-05",
+    "Temperature": 191.5,
+    "Pressure": 13,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:13.87999+08:00",
+    "DeviceId": 6,
+    "DeviceName": "设备-06",
+    "Temperature": 175.9,
+    "Pressure": 13.3,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:13.88+08:00",
+    "DeviceId": 7,
+    "DeviceName": "设备-07",
+    "Temperature": 212.2,
+    "Pressure": 14,
+    "Alarm": "⚠报警"
+  },
+  {
+    "Time": "2026-11-30T14:41:13.880005+08:00",
+    "DeviceId": 8,
+    "DeviceName": "设备-08",
+    "Temperature": 111.2,
+    "Pressure": 6.6,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:13.88001+08:00",
+    "DeviceId": 9,
+    "DeviceName": "设备-09",
+    "Temperature": 199.8,
+    "Pressure": 8.5,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:13.880014+08:00",
+    "DeviceId": 10,
+    "DeviceName": "设备-10",
+    "Temperature": 184.3,
+    "Pressure": 9,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:13.880019+08:00",
+    "DeviceId": 11,
+    "DeviceName": "设备-11",
+    "Temperature": 129.9,
+    "Pressure": 6.5,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:13.880023+08:00",
+    "DeviceId": 12,
+    "DeviceName": "设备-12",
+    "Temperature": 159.7,
+    "Pressure": 6.2,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:13.880028+08:00",
+    "DeviceId": 13,
+    "DeviceName": "设备-13",
+    "Temperature": 106.9,
+    "Pressure": 11.9,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:13.880033+08:00",
+    "DeviceId": 14,
+    "DeviceName": "设备-14",
+    "Temperature": 156.5,
+    "Pressure": 12.4,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:13.880037+08:00",
+    "DeviceId": 15,
+    "DeviceName": "设备-15",
+    "Temperature": 188.8,
+    "Pressure": 11.9,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:13.880042+08:00",
+    "DeviceId": 16,
+    "DeviceName": "设备-16",
+    "Temperature": 78.4,
+    "Pressure": 5.6,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:13.880046+08:00",
+    "DeviceId": 17,
+    "DeviceName": "设备-17",
+    "Temperature": 140.5,
+    "Pressure": 10,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:13.88005+08:00",
+    "DeviceId": 18,
+    "DeviceName": "设备-18",
+    "Temperature": 197.8,
+    "Pressure": 13.3,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:13.880056+08:00",
+    "DeviceId": 19,
+    "DeviceName": "设备-19",
+    "Temperature": 204.2,
+    "Pressure": 7.9,
+    "Alarm": "⚠报警"
+  },
+  {
+    "Time": "2026-11-30T14:41:13.88006+08:00",
+    "DeviceId": 20,
+    "DeviceName": "设备-20",
+    "Temperature": 68.5,
+    "Pressure": 11.9,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:15.881347+08:00",
+    "DeviceId": 0,
+    "DeviceName": "设备-00",
+    "Temperature": 151.3,
+    "Pressure": 13,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:15.881355+08:00",
+    "DeviceId": 1,
+    "DeviceName": "设备-01",
+    "Temperature": 170.1,
+    "Pressure": 7.2,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:15.88136+08:00",
+    "DeviceId": 2,
+    "DeviceName": "设备-02",
+    "Temperature": 113.3,
+    "Pressure": 10.2,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:15.881367+08:00",
+    "DeviceId": 3,
+    "DeviceName": "设备-03",
+    "Temperature": 154.1,
+    "Pressure": 8.3,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:15.881381+08:00",
+    "DeviceId": 4,
+    "DeviceName": "设备-04",
+    "Temperature": 151.3,
+    "Pressure": 14.4,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:15.881386+08:00",
+    "DeviceId": 5,
+    "DeviceName": "设备-05",
+    "Temperature": 169.5,
+    "Pressure": 12.4,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:15.88139+08:00",
+    "DeviceId": 6,
+    "DeviceName": "设备-06",
+    "Temperature": 186.7,
+    "Pressure": 13.3,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:15.881395+08:00",
+    "DeviceId": 7,
+    "DeviceName": "设备-07",
+    "Temperature": 103.4,
+    "Pressure": 6.1,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:15.881399+08:00",
+    "DeviceId": 8,
+    "DeviceName": "设备-08",
+    "Temperature": 175.1,
+    "Pressure": 9.1,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:15.88141+08:00",
+    "DeviceId": 9,
+    "DeviceName": "设备-09",
+    "Temperature": 217.2,
+    "Pressure": 6,
+    "Alarm": "⚠报警"
+  },
+  {
+    "Time": "2026-11-30T14:41:15.881415+08:00",
+    "DeviceId": 10,
+    "DeviceName": "设备-10",
+    "Temperature": 197.7,
+    "Pressure": 13.5,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:15.88142+08:00",
+    "DeviceId": 11,
+    "DeviceName": "设备-11",
+    "Temperature": 199.5,
+    "Pressure": 5.5,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:15.881424+08:00",
+    "DeviceId": 12,
+    "DeviceName": "设备-12",
+    "Temperature": 162.5,
+    "Pressure": 11.7,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:15.881429+08:00",
+    "DeviceId": 13,
+    "DeviceName": "设备-13",
+    "Temperature": 112.8,
+    "Pressure": 5.4,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:15.881433+08:00",
+    "DeviceId": 14,
+    "DeviceName": "设备-14",
+    "Temperature": 159,
+    "Pressure": 10.6,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:15.881438+08:00",
+    "DeviceId": 15,
+    "DeviceName": "设备-15",
+    "Temperature": 188.3,
+    "Pressure": 5.3,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:15.881443+08:00",
+    "DeviceId": 16,
+    "DeviceName": "设备-16",
+    "Temperature": 135.1,
+    "Pressure": 13,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:15.881447+08:00",
+    "DeviceId": 17,
+    "DeviceName": "设备-17",
+    "Temperature": 179.3,
+    "Pressure": 12,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:15.881452+08:00",
+    "DeviceId": 18,
+    "DeviceName": "设备-18",
+    "Temperature": 140.2,
+    "Pressure": 8.8,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:15.881456+08:00",
+    "DeviceId": 19,
+    "DeviceName": "设备-19",
+    "Temperature": 149.2,
+    "Pressure": 12.2,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:15.881461+08:00",
+    "DeviceId": 20,
+    "DeviceName": "设备-20",
+    "Temperature": 93.1,
+    "Pressure": 13.5,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:17.882592+08:00",
+    "DeviceId": 0,
+    "DeviceName": "设备-00",
+    "Temperature": 102.9,
+    "Pressure": 9.3,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:17.882595+08:00",
+    "DeviceId": 1,
+    "DeviceName": "设备-01",
+    "Temperature": 136,
+    "Pressure": 12.3,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:17.882598+08:00",
+    "DeviceId": 2,
+    "DeviceName": "设备-02",
+    "Temperature": 117,
+    "Pressure": 5.3,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:17.8826+08:00",
+    "DeviceId": 3,
+    "DeviceName": "设备-03",
+    "Temperature": 78.9,
+    "Pressure": 9.8,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:17.882602+08:00",
+    "DeviceId": 4,
+    "DeviceName": "设备-04",
+    "Temperature": 80.8,
+    "Pressure": 6.2,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:17.882604+08:00",
+    "DeviceId": 5,
+    "DeviceName": "设备-05",
+    "Temperature": 141.7,
+    "Pressure": 10.3,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:17.882606+08:00",
+    "DeviceId": 6,
+    "DeviceName": "设备-06",
+    "Temperature": 71.7,
+    "Pressure": 9.9,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:17.882608+08:00",
+    "DeviceId": 7,
+    "DeviceName": "设备-07",
+    "Temperature": 188.6,
+    "Pressure": 6.6,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:17.882617+08:00",
+    "DeviceId": 8,
+    "DeviceName": "设备-08",
+    "Temperature": 204.3,
+    "Pressure": 13.6,
+    "Alarm": "⚠报警"
+  },
+  {
+    "Time": "2026-11-30T14:41:17.882619+08:00",
+    "DeviceId": 9,
+    "DeviceName": "设备-09",
+    "Temperature": 177.6,
+    "Pressure": 6.7,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:17.882622+08:00",
+    "DeviceId": 10,
+    "DeviceName": "设备-10",
+    "Temperature": 146.3,
+    "Pressure": 11.8,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:17.882624+08:00",
+    "DeviceId": 11,
+    "DeviceName": "设备-11",
+    "Temperature": 123.6,
+    "Pressure": 6.9,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:17.882626+08:00",
+    "DeviceId": 12,
+    "DeviceName": "设备-12",
+    "Temperature": 147.5,
+    "Pressure": 12.4,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:17.882628+08:00",
+    "DeviceId": 13,
+    "DeviceName": "设备-13",
+    "Temperature": 182.2,
+    "Pressure": 10.8,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:17.882631+08:00",
+    "DeviceId": 14,
+    "DeviceName": "设备-14",
+    "Temperature": 214,
+    "Pressure": 5.2,
+    "Alarm": "⚠报警"
+  },
+  {
+    "Time": "2026-11-30T14:41:17.882633+08:00",
+    "DeviceId": 15,
+    "DeviceName": "设备-15",
+    "Temperature": 149.9,
+    "Pressure": 10.5,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:17.882636+08:00",
+    "DeviceId": 16,
+    "DeviceName": "设备-16",
+    "Temperature": 193.5,
+    "Pressure": 7,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:17.882638+08:00",
+    "DeviceId": 17,
+    "DeviceName": "设备-17",
+    "Temperature": 63.8,
+    "Pressure": 6.5,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:17.88264+08:00",
+    "DeviceId": 18,
+    "DeviceName": "设备-18",
+    "Temperature": 126.7,
+    "Pressure": 14.4,
+    "Alarm": ""
+  },
+  {
+    "Time": "2026-11-30T14:41:17.882642+08:00",
+    "DeviceId": 19,
+    "DeviceName": "设备-19",
+    "Temperature": 214.6,
+    "Pressure": 11.1,
+    "Alarm": "⚠报警"
+  },
+  {
+    "Time": "2026-11-30T14:41:17.882644+08:00",
+    "DeviceId": 20,
+    "DeviceName": "设备-20",
+    "Temperature": 187.3,
+    "Pressure": 10.7,
+    "Alarm": ""
+  }
+]

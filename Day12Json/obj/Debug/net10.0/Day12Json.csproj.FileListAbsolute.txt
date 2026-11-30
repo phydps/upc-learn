@@ -1,0 +1,15 @@
+/Users/hoyeepang/upc-learn/Day12Json/obj/Debug/net10.0/Day12Json.GeneratedMSBuildEditorConfig.editorconfig
+/Users/hoyeepang/upc-learn/Day12Json/obj/Debug/net10.0/Day12Json.AssemblyInfoInputs.cache
+/Users/hoyeepang/upc-learn/Day12Json/obj/Debug/net10.0/Day12Json.AssemblyInfo.cs
+/Users/hoyeepang/upc-learn/Day12Json/obj/Debug/net10.0/Day12Json.csproj.CoreCompileInputs.cache
+/Users/hoyeepang/upc-learn/Day12Json/obj/Debug/net10.0/Day12Json.sourcelink.json
+/Users/hoyeepang/upc-learn/Day12Json/bin/Debug/net10.0/Day12Json
+/Users/hoyeepang/upc-learn/Day12Json/bin/Debug/net10.0/Day12Json.deps.json
+/Users/hoyeepang/upc-learn/Day12Json/bin/Debug/net10.0/Day12Json.runtimeconfig.json
+/Users/hoyeepang/upc-learn/Day12Json/bin/Debug/net10.0/Day12Json.dll
+/Users/hoyeepang/upc-learn/Day12Json/bin/Debug/net10.0/Day12Json.pdb
+/Users/hoyeepang/upc-learn/Day12Json/obj/Debug/net10.0/Day12Json.dll
+/Users/hoyeepang/upc-learn/Day12Json/obj/Debug/net10.0/refint/Day12Json.dll
+/Users/hoyeepang/upc-learn/Day12Json/obj/Debug/net10.0/Day12Json.pdb
+/Users/hoyeepang/upc-learn/Day12Json/obj/Debug/net10.0/Day12Json.genruntimeconfig.cache
+/Users/hoyeepang/upc-learn/Day12Json/obj/Debug/net10.0/ref/Day12Json.dll

@@ -1,0 +1,15 @@
+/Users/hoyeepang/upc-learn/Day14Simulator/obj/Debug/net10.0/Day14Simulator.GeneratedMSBuildEditorConfig.editorconfig
+/Users/hoyeepang/upc-learn/Day14Simulator/obj/Debug/net10.0/Day14Simulator.AssemblyInfoInputs.cache
+/Users/hoyeepang/upc-learn/Day14Simulator/obj/Debug/net10.0/Day14Simulator.AssemblyInfo.cs
+/Users/hoyeepang/upc-learn/Day14Simulator/obj/Debug/net10.0/Day14Simulator.csproj.CoreCompileInputs.cache
+/Users/hoyeepang/upc-learn/Day14Simulator/obj/Debug/net10.0/Day14Simulator.sourcelink.json
+/Users/hoyeepang/upc-learn/Day14Simulator/bin/Debug/net10.0/Day14Simulator
+/Users/hoyeepang/upc-learn/Day14Simulator/bin/Debug/net10.0/Day14Simulator.deps.json
+/Users/hoyeepang/upc-learn/Day14Simulator/bin/Debug/net10.0/Day14Simulator.runtimeconfig.json
+/Users/hoyeepang/upc-learn/Day14Simulator/bin/Debug/net10.0/Day14Simulator.dll
+/Users/hoyeepang/upc-learn/Day14Simulator/bin/Debug/net10.0/Day14Simulator.pdb
+/Users/hoyeepang/upc-learn/Day14Simulator/obj/Debug/net10.0/Day14Simulator.dll
+/Users/hoyeepang/upc-learn/Day14Simulator/obj/Debug/net10.0/refint/Day14Simulator.dll
+/Users/hoyeepang/upc-learn/Day14Simulator/obj/Debug/net10.0/Day14Simulator.pdb
+/Users/hoyeepang/upc-learn/Day14Simulator/obj/Debug/net10.0/Day14Simulator.genruntimeconfig.cache
+/Users/hoyeepang/upc-learn/Day14Simulator/obj/Debug/net10.0/ref/Day14Simulator.dll
