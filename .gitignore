@@ -1,3 +1,5 @@
 # ===== 构建输出（核心） =====
 **/[Bb]in/
 **/[Oo]bj/
+
+.vscode/settings.json

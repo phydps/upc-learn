@@ -1,0 +1,29 @@
+<!-- 设备卡片控件：ListBox 中每一项的展示模板
+     x:Name="root" —— 给控件起名，下面可用 #root 引用它自己 -->
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:converters="clr-namespace:UpcMonitor.Converters"
+             x:Class="UpcMonitor.Views.DeviceCard"
+             x:Name="root">
+  <UserControl.Resources>
+    <!-- 注册值转换器实例，x:Key 是资源字典里的"键"，供下面 StaticResource 引用 -->
+    <converters:StatusToBrushConverter x:Key="StatusToBrush"/>
+  </UserControl.Resources>
+
+  <!-- DataContext="{Binding #root.Device}"：
+       把本控件的 Device 依赖属性（见 .axaml.cs 的 StyledProperty）设为内部子控件的数据上下文，
+       于是下面的 Name/Temperature/Status 都是"Device 对象的属性" -->
+  <Grid ColumnDefinitions="40,*,110,90" Margin="8,6" VerticalAlignment="Center"
+        DataContext="{ReflectionBinding #root.Device}" Background="Transparent">
+    <TextBlock Grid.Column="0" Text="▣" FontSize="20" Foreground="#38bdf8" VerticalAlignment="Center"/>
+    <TextBlock Grid.Column="1" Text="{ReflectionBinding Name}" FontWeight="Bold"
+               Margin="0,0,12,0" VerticalAlignment="Center" Foreground="#e2e8f0"/>
+    <TextBlock Grid.Column="2" Text="{ReflectionBinding Temperature}" Foreground="#fbbf24" VerticalAlignment="Center"/>
+    <!-- Converter={StaticResource StatusToBrush}：
+         Status 字符串先经 StatusToBrushConverter 转换成颜色画刷，再赋给 Background -->
+    <Border Grid.Column="3" Background="{ReflectionBinding Status, Converter={StaticResource StatusToBrush}}"
+            CornerRadius="10" Padding="10,3" HorizontalAlignment="Left">
+      <TextBlock Text="{ReflectionBinding Status}" FontSize="12" Foreground="White"/>
+    </Border>
+  </Grid>
+</UserControl>

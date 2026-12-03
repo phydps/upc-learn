@@ -1,0 +1,25 @@
+<!-- 设备详情弹窗：
+     DataContext 在 .axaml.cs 里被设为传入的 Device 对象，
+     所以下面绑定的 Name/Id/... 都是 Device 的属性 -->
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="UpcMonitor.Views.DeviceDetailWindow"
+        Title="设备详情" Width="420" Height="360"
+        WindowStartupLocation="CenterOwner" Background="#0f1724">
+  <StackPanel Margin="24" Spacing="14">
+    <TextBlock Text="设备详情" FontSize="22" FontWeight="Bold" Foreground="#38bdf8"/>
+    <Border Background="#1e2a3a" CornerRadius="8" Padding="16">
+      <StackPanel Spacing="10">
+        <TextBlock Text="{ReflectionBinding Name}" FontSize="18" FontWeight="Bold" Foreground="#e2e8f0"/>
+        <!-- StringFormat：绑定值的格式化模板，{0} 会被属性值替换
+             （等价于 C# 的 $"设备编号：{device.Id}"） -->
+        <TextBlock Text="{ReflectionBinding Id, StringFormat=设备编号：{0}}" Foreground="#cbd5e1"/>
+        <TextBlock Text="{ReflectionBinding Temperature, StringFormat=当前温度：{0} ℃}" Foreground="#cbd5e1"/>
+        <TextBlock Text="{ReflectionBinding Pressure, StringFormat=当前压力：{0} MPa}" Foreground="#cbd5e1"/>
+        <TextBlock Text="{ReflectionBinding Status, StringFormat=运行状态：{0}}" Foreground="#cbd5e1"/>
+      </StackPanel>
+    </Border>
+    <!-- 普通按钮用 Click 事件（没有命令逻辑时够用），处理方法见 .axaml.cs -->
+    <Button Content="关闭" Click="Close_Click" HorizontalAlignment="Right" Width="100"/>
+  </StackPanel>
+</Window>

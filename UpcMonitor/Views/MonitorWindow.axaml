@@ -1,0 +1,94 @@
+<!-- ════════════════════════════════════════════════════════════
+     XAML = 用 XML 语法"声明"界面长什么样（结构 + 样式 + 绑定）
+     ── 顶部 xmlns 声明（xml namespace 命名空间）─────────────
+       xmlns        = 默认命名空间（Avalonia 控件都从这里解析）
+       xmlns:x      = XAML 辅助功能（x:Class 等）
+       xmlns:lvc    = 给 LiveCharts 图表控件起的别名前缀
+       xmlns:views  = 引用自己的 Views 命名空间（才能用 <views:DeviceCard>）
+       x:Class      = 把本 XAML 与 .axaml.cs 里的哪个类绑定（partial 合并）
+     ── 绑定语法速查（对应 C# 文件里的属性/命令）─────────────
+       {ReflectionBinding 属性名}   → 去 DataContext（=ViewModel）找同名属性
+       {ReflectionBinding}          → 绑定"当前数据项"本身（如 ListBox 每项）
+       {ReflectionBinding A, Converter={StaticResource B}} → 取值后交给转换器翻译
+       Command="{ReflectionBinding XxxCommand}" → 绑定 RelayCommand，按钮点击=执行命令
+     ═══════════════════════════════════════════════════════════ -->
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:lvc="using:LiveChartsCore.SkiaSharpView.Avalonia"
+        xmlns:views="clr-namespace:UpcMonitor.Views"
+        x:Class="UpcMonitor.Views.MonitorWindow"
+        Title="设备监控中心" Width="1200" Height="800"
+        WindowStartupLocation="CenterScreen" Background="#0f1724">
+
+  <Grid RowDefinitions="Auto,*,Auto" Margin="16">
+    <!-- 顶部标题栏 -->
+    <Border Grid.Row="0" Background="#18263b" CornerRadius="8" Padding="16,12" Margin="0,0,0,12">
+      <DockPanel>
+        <StackPanel Orientation="Horizontal" DockPanel.Dock="Left" Spacing="12">
+          <TextBlock Text="⚙" FontSize="24" Foreground="#38bdf8"/>
+          <TextBlock Text="设备监控中心" FontSize="22" FontWeight="Bold" Foreground="#e2e8f0"/>
+          <!-- 绑定 ViewModel.Status 属性（见 DeviceViewModel.cs），值一变文本自动刷新 -->
+          <TextBlock Text="{ReflectionBinding Status}" Foreground="#4ade80"
+                     VerticalAlignment="Center" Margin="20,0,0,0"/>
+        </StackPanel>
+        <StackPanel Orientation="Horizontal" DockPanel.Dock="Right" HorizontalAlignment="Right" Spacing="8">
+          <!-- Command 绑定 ViewModel 的 RelayCommand（不是 Click 事件）：
+               点击 → RelayCommand.Execute() 执行 lambda；
+               CanExecute 为 false 时按钮自动禁用（如温度≥100 时"加热"变灰） -->
+          <Button Content="▶ 启动" Command="{ReflectionBinding StartCommand}" Background="#0284c7" Foreground="White"/>
+          <Button Content="■ 停止" Command="{ReflectionBinding StopCommand}"/>
+          <Button Content="↺ 复位" Command="{ReflectionBinding ResetCommand}"/>
+        </StackPanel>
+      </DockPanel>
+    </Border>
+
+    <!-- 中间内容 -->
+    <Grid Grid.Row="1" ColumnDefinitions="220,*">
+      <Border Grid.Column="0" Background="#18263b" CornerRadius="8" Padding="12" Margin="0,0,12,0">
+        <TreeView>
+          <TreeViewItem Header="产线 A" IsExpanded="True" Foreground="#e2e8f0">
+            <TreeViewItem Header="A-01 注塑机" Foreground="#cbd5e1"/>
+            <TreeViewItem Header="A-02 机械臂" Foreground="#cbd5e1"/>
+          </TreeViewItem>
+          <TreeViewItem Header="产线 B" IsExpanded="True" Foreground="#e2e8f0">
+            <TreeViewItem Header="B-01 检测台" Foreground="#cbd5e1"/>
+            <TreeViewItem Header="B-02 包装机" Foreground="#cbd5e1"/>
+          </TreeViewItem>
+        </TreeView>
+      </Border>
+
+      <Grid Grid.Column="1" RowDefinitions="*,Auto">
+        <Border Grid.Row="0" Background="#18263b" CornerRadius="8" Padding="12" Margin="0,0,0,12">
+          <!-- 折线图：Series 绑定 ViewModel.MultiSeries（两条曲线）。
+               数据源是 ObservableCollection，定时器一 Add/Remove 曲线就实时滚动 -->
+          <lvc:CartesianChart Series="{ReflectionBinding MultiSeries}" AnimationsSpeed="0:0:0.2"/>
+        </Border>
+        <Border Grid.Row="1" Background="#18263b" CornerRadius="8" Padding="8">
+          <!-- ItemsSource 绑定 ViewModel.Devices 集合（4 台设备）。
+               DoubleTapped 是"事件"绑定（不是 Binding）：双击某项 → 后台代码
+               DevicesList_DoubleTapped 打开详情窗（见 .axaml.cs） -->
+          <ListBox ItemsSource="{ReflectionBinding Devices}" Background="Transparent"
+                   DoubleTapped="DevicesList_DoubleTapped"
+                   Foreground="#e2e8f0">
+            <ListBox.ItemTemplate>
+              <DataTemplate>
+                <!-- DataTemplate = 列表"每一项长什么样"的模板。
+                     {ReflectionBinding}（不写属性名）= 绑定当前项（一个 Device 对象），
+                     把它整个塞进 DeviceCard 的 Device 依赖属性 -->
+                <views:DeviceCard Device="{ReflectionBinding}"/>
+              </DataTemplate>
+            </ListBox.ItemTemplate>
+          </ListBox>
+        </Border>
+      </Grid>
+    </Grid>
+
+    <!-- 底部状态栏 -->
+    <Border Grid.Row="2" Background="#18263b" CornerRadius="8" Padding="12,8" Margin="0,12,0,0">
+      <DockPanel>
+        <TextBlock Text="● 通信已连接  Modbus TCP 192.168.1.10:502" DockPanel.Dock="Left" Foreground="#4ade80"/>
+        <TextBlock Text="UpcMonitor · Day29 作品" DockPanel.Dock="Right" HorizontalAlignment="Right" Foreground="#94a3b8"/>
+      </DockPanel>
+    </Border>
+  </Grid>
+</Window>
