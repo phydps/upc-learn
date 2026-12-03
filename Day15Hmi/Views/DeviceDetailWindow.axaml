@@ -1,0 +1,21 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Day15Hmi.Views.DeviceDetailWindow"
+        Title="设备详情" Width="420" Height="360"
+        WindowStartupLocation="CenterOwner">
+  <StackPanel Margin="24" Spacing="14">
+    <TextBlock Text="设备详情" FontSize="22" FontWeight="Bold" Foreground="#38bdf8"/>
+
+    <Border Background="#ffffff" CornerRadius="8" Padding="16">
+      <StackPanel Spacing="10">
+        <TextBlock Text="{ReflectionBinding Name}" FontSize="18" FontWeight="Bold"/>
+        <TextBlock Text="{ReflectionBinding Id, StringFormat=设备编号：{0}}"/>
+        <TextBlock Text="{ReflectionBinding Temperature, StringFormat=当前温度：{0} ℃}"/>
+        <TextBlock Text="{ReflectionBinding Pressure, StringFormat=当前压力：{0} MPa}"/>
+        <TextBlock Text="{ReflectionBinding Status, StringFormat=运行状态：{0}}"/>
+      </StackPanel>
+    </Border>
+
+    <Button Content="关闭" Click="Close_Click" HorizontalAlignment="Right" Width="100"/>
+  </StackPanel>
+</Window>

@@ -1,0 +1,378 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:views="clr-namespace:Day15Hmi.Views"
+        xmlns:converters="clr-namespace:Day15Hmi.Converters"
+        xmlns:lvc="using:LiveChartsCore.SkiaSharpView.Avalonia"
+        x:Class="Day15Hmi.MainWindow"
+        Title="设备监控中心 - Day16"
+        Width="1000" Height="650"
+        Background="#FFFFFF"
+        >
+  <!-- 集中样式 -->
+  <Window.Styles>
+    <Style Selector="Button">
+      <Setter Property="Background" Value="#323248"/>
+      <Setter Property="Foreground" Value="#E0E0F0"/>
+      <Setter Property="Padding" Value="14,7"/>
+      <Setter Property="CornerRadius" Value="4"/>
+      <Setter Property="FontSize" Value="13"/>
+      <Setter Property="Margin" Value="0,0,8,0"/>
+    </Style>
+    <Style Selector="Button.accent">
+      <Setter Property="Background" Value="#1976D2"/>
+      <Setter Property="Foreground" Value="White"/>
+    </Style>
+    <Style Selector="TextBlock.title">
+      <Setter Property="FontSize" Value="20"/>
+      <Setter Property="FontWeight" Value="Bold"/>
+      <Setter Property="Foreground" Value="#4FC3F7"/>
+    </Style>
+    <Style Selector="TextBlock.label">
+      <Setter Property="Foreground" Value="#B0B0C0"/>
+      <Setter Property="FontSize" Value="12"/>
+    </Style>
+    <Style Selector="TextBox">
+      <Setter Property="Background" Value="#323248"/>
+      <Setter Property="Foreground" Value="#E0E0F0"/>
+      <Setter Property="Width" Value="160"/>
+      <Setter Property="Watermark" Value="请输入"/>
+    </Style>
+  </Window.Styles>
+  <Window.Resources>
+    <converters:StatusToBrushConverter x:Key="StatusToBrush"/>
+  </Window.Resources>
+
+  <Grid RowDefinitions="Auto,*,Auto" Margin="12">
+
+    <!-- 顶部标题栏 -->
+    <Border Grid.Row="0" Background="#F2F2F2" Padding="16,12" CornerRadius="6">
+      <Grid ColumnDefinitions="*,Auto">
+        <StackPanel Orientation="Horizontal" Spacing="16">
+          <TextBlock Text="设备监控中心" FontSize="20" FontWeight="Bold" Foreground="#4FC3F7"/>
+          <TextBlock x:Name="txtStatus"  Text="● 系统就绪" FontSize="13" Foreground="#81C784" VerticalAlignment="Center"/>
+        </StackPanel>
+        <!-- 运行按钮 -->
+        <StackPanel Grid.Column="1" Orientation="Horizontal">
+          <Button x:Name="btnStart" Content="▶ 启动" Classes="accent" Click="Start_Click"></Button>
+          <Button x:Name="btnStop" Content="■ 停止" Click="Stop_Click"></Button>
+          <Button x:Name="btnReset" Content="↺ 复位" Click="Reset_Click"></Button>
+        </StackPanel>
+      </Grid>
+    </Border>
+
+    <!-- 主体：左设备树 + 右数据面板 -->
+    <Grid Grid.Row="1" ColumnDefinitions="220,*" Margin="0,12">
+
+      <!-- 左侧设备树 -->
+      <Border Grid.Column="0" Background="#F2F2F2" CornerRadius="6" Padding="8">
+        <StackPanel>
+          <TextBlock Text="设备列表" Foreground="#B0B0C0" FontSize="13" Margin="8,6,0,10"/>
+          <TreeView>
+            <TreeViewItem Header="产线 A" IsExpanded="True" Foreground="#A9A9D6">
+              <TreeViewItem Header="A-01 注塑机" Foreground="#C8C8E4"/>
+              <TreeViewItem Header="A-02 机械臂" Foreground="#C8C8E4"/>
+              <TreeViewItem Header="A-03 传送带" Foreground="#C8C8E4"/>
+            </TreeViewItem>
+            <TreeViewItem Header="产线 B" IsExpanded="True" Foreground="#A9A9D6">
+              <TreeViewItem Header="B-01 检测台" Foreground="#C8C8E4"/>
+              <TreeViewItem Header="B-02 包装机" Foreground="#C8C8E4"/>
+            </TreeViewItem>
+          </TreeView>
+        </StackPanel>
+      </Border>
+
+      <!-- 右侧数据面板 -->
+      <Border Grid.Column="1" Background="#F2F2F2" CornerRadius="6" Padding="16" Margin="12,0,0,0">
+        <!-- <StackPanel Spacing="14">
+        <TextBlock Text="A-01 注塑机 · 实时数据" FontSize="16" FontWeight="Bold" Foreground="#A9A9D6"/>
+
+        <Grid ColumnDefinitions="*,*,*">
+        <Border Grid.Column="0" Background="#323248" CornerRadius="6" Padding="14" Margin="0,0,6,0">
+        <StackPanel Spacing="4">
+        <TextBlock Text="温度" Foreground="#B0B0C0" FontSize="12"/>
+        <TextBlock Text="182.5 °C" Foreground="#4FC3F7" FontSize="22" FontWeight="Bold"/>
+        <TextBlock Text="正常" Foreground="#81C784" FontSize="11"/>
+        </StackPanel>
+        </Border>
+        <Border Grid.Column="1" Background="#323248" CornerRadius="6" Padding="14" Margin="6,0">
+        <StackPanel Spacing="4">
+        <TextBlock Text="压力" Foreground="#B0B0C0" FontSize="12"/>
+        <TextBlock Text="12.3 MPa" Foreground="#4FC3F7" FontSize="22" FontWeight="Bold"/>
+        <TextBlock Text="正常" Foreground="#81C784" FontSize="11"/>
+        </StackPanel>
+        </Border>
+        <Border Grid.Column="2" Background="#323248" CornerRadius="6" Padding="14" Margin="6,0,0,0">
+        <StackPanel Spacing="4">
+        <TextBlock Text="状态" Foreground="#B0B0C0" FontSize="12"/>
+        <TextBlock Text="运行中" Foreground="#FFB74D" FontSize="22" FontWeight="Bold"/>
+        <TextBlock Text="已连续运行 48h" Foreground="#808090" FontSize="11"/>
+        </StackPanel>
+        </Border>
+        </Grid>
+
+        <TextBlock Text="最近事件" Foreground="#B0B0C0" FontSize="13" Margin="0,6,0,0"/>
+        <ListBox Background="Transparent" Foreground="#E0E0F0">
+        <ListBoxItem Foreground="#808090">14:32:05  A-01 温度正常范围</ListBoxItem>
+        <ListBoxItem Foreground="#808090">14:30:11  B-02 完成一次包装</ListBoxItem>
+        <ListBoxItem Foreground="#808090">14:28:47  A-03 传送带速度调整</ListBoxItem>
+        </ListBox>
+        </StackPanel> -->
+        <TabControl>
+          <!-- 页签1：实时数据表格 -->
+          <TabItem Header="实时数据">
+            <!-- <DataGrid x:Name="dgDevices" IsReadOnly="True" GridLinesVisibility="All">
+            <DataGrid.Columns>
+            <DataGridTextColumn Header="ID" Binding="{Binding Id}" Width="60"/>
+            <DataGridTextColumn Header="设备名称" Binding="{Binding Name}" Width="*"/>
+            <DataGridTextColumn Header="温度(°C)" Binding="{Binding Temp}" Width="90"/>
+            <DataGridTextColumn Header="压力(MPa)" Binding="{Binding Pressure}" Width="90"/>
+            <DataGridTextColumn Header="状态" Binding="{Binding Status}" Width="90"/>
+            </DataGrid.Columns>
+            </DataGrid> -->
+            <ListBox x:Name="dgDevices">
+              <ListBox.ItemTemplate>
+                <DataTemplate>
+                  <StackPanel Orientation="Horizontal" Spacing="12">
+                    <TextBlock Text="{ReflectionBinding Id}" Width="50"/>
+                    <TextBlock Text="{ReflectionBinding Name}" Width="120"/>
+                    <TextBlock Text="{ReflectionBinding Temperature}" Width="80"/>
+                    <TextBlock Text="{ReflectionBinding Pressure}" Width="80"/>
+                    <TextBlock Text="{ReflectionBinding Status}" Width="120"/>
+                  </StackPanel>
+                </DataTemplate>
+              </ListBox.ItemTemplate>
+            </ListBox>
+          </TabItem>
+
+          <!-- 页签2：参数设置（各种输入控件） -->
+          <TabItem Header="参数设置">
+            <!-- <StackPanel Spacing="10" Margin="16" HorizontalAlignment="Left">
+            <TextBlock Text="设备名称" Classes="label"/>
+            <TextBox/>
+            <TextBlock Text="采集频率" Classes="label" Margin="0,8,0,0"/>
+            <ComboBox SelectedIndex="1" Width="160">
+            <ComboBoxItem>1 秒</ComboBoxItem>
+            <ComboBoxItem>2 秒</ComboBoxItem>
+            <ComboBoxItem>5 秒</ComboBoxItem>
+            </ComboBox>
+            <CheckBox IsChecked="True" Foreground="#E0E0F0" Margin="0,8,0,0">启用超温报警</CheckBox>
+            <CheckBox Foreground="#E0E0F0">自动保存历史</CheckBox>
+            </StackPanel> -->
+            <Grid RowDefinitions="Auto,*,Auto" Margin="16">
+              <TextBlock Grid.Row="0" Text="布局实验室：5 种容器对比"
+                         FontSize="16" FontWeight="Bold" Margin="0,0,0,12"/>
+
+              <Grid Grid.Row="1" ColumnDefinitions="160,*">
+                <!-- 左列：StackPanel 竖排 -->
+                <StackPanel Grid.Column="0" Spacing="8" Margin="0,0,16,0">
+                  <TextBlock Text="工具箱" FontWeight="Bold"/>
+                  <Button Content="设备A"/>
+                  <Button Content="设备B"/>
+                  <Button Content="设备C"/>
+                </StackPanel>
+
+                <!-- 右列：WrapPanel + Canvas -->
+                <StackPanel Grid.Column="1" Spacing="12">
+                  <TextBlock Text="WrapPanel：卡片流（自动换行）" FontWeight="Bold"/>
+                  <WrapPanel Orientation="Horizontal">
+                    <Border Width="110" Height="64" Margin="0,0,10,10" Background="#1e2a3a" CornerRadius="6" Padding="10">
+                      <TextBlock Text="温度" VerticalAlignment="Center"/>
+                    </Border>
+                    <Border Width="110" Height="64" Margin="0,0,10,10" Background="#1e2a3a" CornerRadius="6" Padding="10">
+                      <TextBlock Text="压力" VerticalAlignment="Center"/>
+                    </Border>
+                    <Border Width="110" Height="64" Margin="0,0,10,10" Background="#1e2a3a" CornerRadius="6" Padding="10">
+                      <TextBlock Text="转速" VerticalAlignment="Center"/>
+                    </Border>
+                    <Border Width="110" Height="64" Margin="0,0,10,10" Background="#1e2a3a" CornerRadius="6" Padding="10">
+                      <TextBlock Text="电流" VerticalAlignment="Center"/>
+                    </Border>
+                  </WrapPanel>
+
+                  <TextBlock Text="Canvas：绝对定位（像 position:absolute）" FontWeight="Bold"/>
+                  <Canvas Height="80" Background="#0f1a2a">
+                    <Border Canvas.Left="10" Canvas.Top="10" Width="80" Height="30" Background="#0ea5e9" CornerRadius="4">
+                      <TextBlock Text="固定位置" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="11"/>
+                    </Border>
+                    <Border Canvas.Left="110" Canvas.Top="40" Width="80" Height="30" Background="#22c55e" CornerRadius="4">
+                      <TextBlock Text="不会流动" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="11"/>
+                    </Border>
+                  </Canvas>
+                </StackPanel>
+              </Grid>
+
+              <!-- 底部：DockPanel -->
+              <DockPanel Grid.Row="2" Margin="0,12,0,0">
+                <TextBlock Text="观察要点" DockPanel.Dock="Left" FontWeight="Bold" Margin="0,0,8,0"/>
+                <TextBlock Text="拖动窗口改宽度：WrapPanel 自动换行，Canvas 位置固定不动"/>
+              </DockPanel>
+            </Grid>
+          </TabItem>
+          <TabItem Header="设备录入">
+            <StackPanel Margin="24" Spacing="12">
+              <TextBlock Text="设备信息录入表单" FontSize="16" FontWeight="Bold" Margin="0,0,0,8"/>
+
+              <StackPanel Orientation="Horizontal" Spacing="12">
+                <TextBlock Text="设备名称：" Width="100" VerticalAlignment="Center"/>
+                <TextBox x:Name="txtName" Text="新设备" Width="240"/>
+              </StackPanel>
+
+              <StackPanel Orientation="Horizontal" Spacing="12">
+                <TextBlock Text="设备类型：" Width="100" VerticalAlignment="Center"/>
+                <ComboBox x:Name="cmbType" Width="240" SelectedIndex="0">
+                  <ComboBoxItem Content="注塑机"/>
+                  <ComboBoxItem Content="机械臂"/>
+                  <ComboBoxItem Content="传送带"/>
+                  <ComboBoxItem Content="检测台"/>
+                </ComboBox>
+              </StackPanel>
+
+              <StackPanel Orientation="Horizontal" Spacing="12">
+                <TextBlock Text="启用状态：" Width="100" VerticalAlignment="Center"/>
+                <CheckBox x:Name="chkEnabled" Content="设备已启用" IsChecked="True"/>
+              </StackPanel>
+
+              <StackPanel Orientation="Horizontal" Spacing="12">
+                <TextBlock Text="运行模式：" Width="100" VerticalAlignment="Center"/>
+                <RadioButton x:Name="rbAuto" GroupName="RunMode" Content="自动" IsChecked="True"/>
+                <RadioButton x:Name="rbManual" GroupName="RunMode" Content="手动"/>
+              </StackPanel>
+
+              <Button Content="保存设备" Click="SaveDevice_Click" HorizontalAlignment="Left" Margin="112,8,0,0"/>
+              <TextBlock x:Name="resultText" Text="填写表单后点击保存" Foreground="#94a3b8" Margin="112,8,0,0" TextWrapping="Wrap"/>
+            </StackPanel>
+          </TabItem>
+          <TabItem Header="数据绑定">
+            <StackPanel Margin="24" Spacing="16">
+              <TextBlock Text="数据绑定：输入即同步" FontSize="16" FontWeight="Bold"/>
+              <StackPanel Spacing="8">
+                <TextBlock Text="① ElementName 绑定：下方文字实时跟着输入框变" FontWeight="Bold"/>
+                <TextBox x:Name="txtBind" Text="Try change me!!!" Width="300" HorizontalAlignment="Left" />
+                <TextBlock Text="{ReflectionBinding Text, ElementName=txtBind}" Foreground="#38bdf8" FontSize="14"/>
+              </StackPanel>
+              <StackPanel Spacing="8">
+                <TextBlock Text="② DataContext 绑定：读取窗口属性" FontWeight="Bold"/>
+                <TextBlock Text="{ReflectionBinding Greeting}" Foreground="#4ade80" FontSize="14"></TextBlock>
+              </StackPanel>
+              <StackPanel Spacing="8">
+                <!-- <TextBlock Text></TextBlock> -->
+              </StackPanel>
+            </StackPanel>
+          </TabItem>
+          <TabItem Header="属性通知">
+            <StackPanel Margin="24" Spacing="16">
+              <TextBlock Text="INotifyPropertyChanged：后台改数据，界面自动更新" FontSize="16" FontWeight="Bold"></TextBlock>
+              <StackPanel Spacing="8">
+                <TextBlock Text="当前温度：" FontWeight="Bold"/>
+                <TextBlock Text="{ReflectionBinding TemperatureText}" FontSize="40" Foreground="#f87171" FontWeight="Bold"/>
+              </StackPanel>
+              <StackPanel Orientation="Horizontal" Spacing="8">
+                <Button Content="升温 +5℃" />
+                <Button Content="降温 -5℃" />
+              </StackPanel>
+
+              <TextBlock Text="点按钮只改了后台属性 Temperature，没碰任何界面控件——文字却自己变了，这就是 PropertyChanged 通知的威力（Vue 响应式同理）"
+                Foreground="#94a3b8" TextWrapping="Wrap"/>
+            </StackPanel>
+          </TabItem>
+          <TabItem Header="命令绑定">
+            <StackPanel Margin="24" Spacing="16">
+              <TextBlock Text="ICommand：按钮逻辑全在 ViewModel，axaml.cs 里没有 Click 方法" FontSize="16" FontWeight="Bold"/>
+
+              <StackPanel Spacing="8">
+                <TextBlock Text="设备状态：" FontWeight="Bold"/>
+                <TextBlock Text="{ReflectionBinding Status}" FontSize="24" Foreground="#4ade80" FontWeight="Bold"/>
+              </StackPanel>
+
+              <StackPanel Orientation="Horizontal" Spacing="8">
+                <Button Content="启动" Command="{ReflectionBinding StartCommand}"/>
+                <Button Content="停止" Command="{ReflectionBinding StopCommand}"/>
+              </StackPanel>
+
+              <StackPanel Spacing="8">
+                <TextBlock Text="温度演示：≥100℃ 升温按钮自动变灰，≤0℃ 降温按钮自动变灰" FontWeight="Bold"/>
+                <TextBlock Text="{ReflectionBinding TemperatureText}" FontSize="32" Foreground="#f87171"/>
+                <StackPanel Orientation="Horizontal" Spacing="8">
+                  <Button Content="升温 +5℃" Command="{ReflectionBinding HeatUpCommand}"/>
+                  <Button Content="降温 -5℃" Command="{ReflectionBinding CoolDownCommand}"/>
+                </StackPanel>
+              </StackPanel>
+
+              <TextBlock Text="Command 绑定 = Vue 的 @click，方法写在 ViewModel，界面彻底解耦"
+               Foreground="#94a3b8" TextWrapping="Wrap"/>
+            </StackPanel>
+          </TabItem>
+          <TabItem Header="数据模板">
+            <Grid RowDefinitions="Auto,*" Margin="16">
+              <TextBlock Grid.Row="0" Text="数据模板：每项显示 图标 + 名称 + 温度 + 状态色块"
+                        FontSize="16" FontWeight="Bold" Margin="0,0,0,12"/>
+
+              <ListBox Grid.Row="1" ItemsSource="{ReflectionBinding Devices}" Background="Transparent">
+                <!-- <Border Grid.Column="3" Background="{ReflectionBinding StatusBrush}"
+                        CornerRadius="10" Padding="10,3" HorizontalAlignment="Left">
+                  <TextBlock Text="{ReflectionBinding Status}" FontSize="12"/>
+                </Border> -->
+
+                <ListBox.ItemTemplate>
+                  <!-- <DataTemplate>
+                    <Grid ColumnDefinitions="40,*,110,90" Margin="8,6" VerticalAlignment="Center">
+                      <TextBlock Grid.Column="0" Text="▣" FontSize="20" Foreground="#38bdf8" VerticalAlignment="Center"/>
+                      <TextBlock Grid.Column="1" Text="{ReflectionBinding Name}" FontWeight="Bold" VerticalAlignment="Center" Margin="0,0,12,0"/>
+                      <TextBlock Grid.Column="2" Text="{ReflectionBinding Temperature}" Foreground="#fbbf24" VerticalAlignment="Center"/>
+                      <Border Grid.Column="3"
+                        Background="{ReflectionBinding Status, Converter={StaticResource StatusToBrush}}"
+                        CornerRadius="10" Padding="10,3" HorizontalAlignment="Left"
+                      >
+                        <TextBlock Text="{ReflectionBinding Status}" FontSize="12"/>
+                      </Border>
+                    </Grid>
+                  </DataTemplate> -->
+                  <DataTemplate>
+                    <views:DeviceCard Device="{ReflectionBinding}"/>
+                  </DataTemplate>
+                </ListBox.ItemTemplate>
+              </ListBox>
+            </Grid>
+          </TabItem>
+          <TabItem Header="实时曲线">
+            <Grid RowDefinitions="Auto,*" Margin="16">
+              <TextBlock Grid.Row="0" Text="实时温度曲线（每秒一个点，自动滚动）"
+                        FontSize="16" FontWeight="Bold" Margin="0,0,0,12"/>
+              <lvc:CartesianChart Grid.Row="1"
+                        Series="{ReflectionBinding Series}"
+                        AnimationsSpeed="0:0:0.2"/>
+            </Grid>
+          </TabItem>
+          <TabItem Header="图表进阶">
+            <Grid RowDefinitions="Auto,*,Auto,*" Margin="16">
+              <TextBlock Grid.Row="0" Text="多序列折线：注塑机 vs 检测台"
+                        FontSize="16" FontWeight="Bold" Margin="0,0,0,8"/>
+
+              <lvc:CartesianChart Grid.Row="1"
+                                  Series="{ReflectionBinding MultiSeries}"
+                                  AnimationsSpeed="0:0:0.2"/>
+
+              <TextBlock Grid.Row="2" Text="状态分布饼图：运行 / 报警 / 停止"
+                        FontSize="16" FontWeight="Bold" Margin="0,16,0,8"/>
+
+              <lvc:PieChart Grid.Row="3"
+                            Series="{ReflectionBinding PieSeries}"
+                            AnimationsSpeed="0:0:0.3"/>
+            </Grid>
+          </TabItem>
+        </TabControl>
+      </Border>
+    </Grid>
+
+    <!-- 底部状态栏 -->
+    <Border Grid.Row="2" Background="#F2F2F2" CornerRadius="6" Padding="10,8">
+      <DockPanel>
+        <TextBlock Text="● 通信已连接  Modbus TCP  192.168.1.10:502"
+                   Foreground="#81C784" FontSize="12" DockPanel.Dock="Left"/>
+        <TextBlock Text="Day15 · 布局练习" Foreground="#808090" FontSize="12"
+                   HorizontalAlignment="Right"/>
+      </DockPanel>
+    </Border>
+
+  </Grid>
+</Window>

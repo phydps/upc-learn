@@ -1,0 +1,23 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:converters="clr-namespace:Day15Hmi.Converters"
+             x:Class="Day15Hmi.Views.DeviceCard"
+             x:Name="root"
+             >
+  <UserControl.Resources>
+    <converters:StatusToBrushConverter x:Key="StatusToBrush"/>
+  </UserControl.Resources>
+
+  <!-- 设备行 子组件封装 -->
+  <Grid ColumnDefinitions="40,*,110,90" Margin="8,6" VerticalAlignment="Center"
+        DataContext="{ReflectionBinding #root.Device}" DoubleTapped="OnDoubleTapped" Background="Transparent">
+    <TextBlock Grid.Column="0" Text="▣" FontSize="20" Foreground="#38bdf8" VerticalAlignment="Center"/>
+    <TextBlock Grid.Column="1" Text="{ReflectionBinding Name}" FontWeight="Bold"
+               Margin="0,0,12,0" VerticalAlignment="Center"/>
+    <TextBlock Grid.Column="2" Text="{ReflectionBinding Temperature}" Foreground="#fbbf24" VerticalAlignment="Center"/>
+    <Border Grid.Column="3" Background="{ReflectionBinding Status, Converter={StaticResource StatusToBrush}}"
+            CornerRadius="10" Padding="10,3" HorizontalAlignment="Left">
+      <TextBlock Text="{ReflectionBinding Status}" FontSize="12"/>
+    </Border>
+  </Grid>
+</UserControl>
