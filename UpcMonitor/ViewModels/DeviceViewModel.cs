@@ -8,6 +8,7 @@ using LiveChartsCore.SkiaSharpView;
 using LiveChartsCore.SkiaSharpView.Painting;
 using SkiaSharp;
 using UpcMonitor.Models;
+using System.Linq;
 
 namespace UpcMonitor.ViewModels;
 
@@ -68,6 +69,14 @@ public class DeviceViewModel : INotifyPropertyChanged
   public RelayCommand StopCommand { get; }
   public RelayCommand ResetCommand { get; }
 
+  // 采集控制
+  private bool _isCollecting = false;
+  private DispatcherTimer? _collectTimer;
+  public string CollectButtonText => _isCollecting ? "⏸ 暂停采集" : "▶ 开始采集";
+  public int AlarmCount => Devices.Count(d => d.Status == "报警");
+  public RelayCommand ToggleCollectCommand { get; }
+
+
   public DeviceViewModel()
   {
     HeatUpCommand = new RelayCommand(() => Temperature += 5, () => Temperature < 100);
@@ -75,8 +84,36 @@ public class DeviceViewModel : INotifyPropertyChanged
     StartCommand = new RelayCommand(() => Status = "运行中");
     StopCommand = new RelayCommand(() => Status = "已停止");
     ResetCommand = new RelayCommand(() => Status = "系统就绪");
-
+    ToggleCollectCommand = new RelayCommand(ToggleCollect);
     StartChartSimulation();
+  }
+
+  private void ToggleCollect()
+  {
+    _isCollecting = !_isCollecting;
+    if(_isCollecting)
+    {
+      _collectTimer = new DispatcherTimer { Interval = TimeSpan.FromSeconds(2) };
+      _collectTimer.Tick += Collect_Tick;
+      _collectTimer.Start();
+      Status = "采集中";
+    }
+    else{
+      _collectTimer?.Stop();
+      Status = "已停止";
+    }
+    OnPropertyChanged(nameof(CollectButtonText));
+  }
+
+  private void Collect_Tick(object? sender, EventArgs e)
+  {
+    foreach (var device in Devices)
+    {
+      device.Temperature = Math.Round(60 + _rnd.NextDouble() * 160, 1);  // 60~220
+      device.Pressure = Math.Round(5 + _rnd.NextDouble() * 10, 1);       // 5~15
+      device.Status = device.Temperature > 200 ? "报警" : "运行中";      // ← Day14 的阈值
+    }
+    OnPropertyChanged(nameof(AlarmCount));
   }
 
   private void StartChartSimulation()

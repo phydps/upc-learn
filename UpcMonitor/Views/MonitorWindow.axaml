@@ -13,12 +13,15 @@
           <TextBlock Text="⚙" FontSize="24" Foreground="#38bdf8"/>
           <TextBlock Text="设备监控中心" FontSize="22" FontWeight="Bold" Foreground="#e2e8f0"/>
           <TextBlock Text="{ReflectionBinding Status}" Foreground="#4ade80"
-                     VerticalAlignment="Center" Margin="20,0,0,0"/>
+            VerticalAlignment="Center" Margin="20,0,0,0"
+          />
+          <TextBlock Text="{ReflectionBinding AlarmCount,StringFormat=⚠ 报警：{0}}" Foreground="#f87171" VerticalAlignment="Center" Margin="16,0,0,0"/>
         </StackPanel>
         <StackPanel Orientation="Horizontal" DockPanel.Dock="Right" HorizontalAlignment="Right" Spacing="8">
           <Button Content="▶ 启动" Command="{ReflectionBinding StartCommand}" Background="#0284c7" Foreground="White"/>
           <Button Content="■ 停止" Command="{ReflectionBinding StopCommand}"/>
           <Button Content="↺ 复位" Command="{ReflectionBinding ResetCommand}"/>
+          <Button Content="{ReflectionBinding CollectButtonText}" Command="{ReflectionBinding ToggleCollectCommand}" Background="#059669" Foreground="White" Margin="16,0,0,0"/>
         </StackPanel>
       </DockPanel>
     </Border>
