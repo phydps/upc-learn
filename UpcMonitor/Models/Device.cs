@@ -18,4 +18,6 @@ public class Device: INotifyPropertyChanged
   public double Pressure { get => _pressure; set { _pressure = value; OnPropertyChanged(); } }
   private string _status = "";
   public string Status { get => _status; set { _status = value; OnPropertyChanged(); } }
+  private string _line="";
+  public string Line { get => _line; set { _line = value; OnPropertyChanged(); } }
 }
