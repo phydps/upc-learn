@@ -44,17 +44,31 @@
         <Border Grid.Row="0" Background="#18263b" CornerRadius="8" Padding="12" Margin="0,0,0,12">
           <lvc:CartesianChart Series="{ReflectionBinding MultiSeries}" AnimationsSpeed="0:0:0.2"/>
         </Border>
-        <Border Grid.Row="1" Background="#18263b" CornerRadius="8" Padding="8">
-          <ListBox ItemsSource="{ReflectionBinding Devices}" Background="Transparent"
-                   DoubleTapped="DevicesList_DoubleTapped"
-                   Foreground="#e2e8f0">
-            <ListBox.ItemTemplate>
-              <DataTemplate>
-                <views:DeviceCard Device="{ReflectionBinding}"/>
-              </DataTemplate>
-            </ListBox.ItemTemplate>
-          </ListBox>
-        </Border>
+        <Grid Grid.Row="1" ColumnDefinitions="*,400">
+          <Border Grid.Column="0" Background="#18263b" CornerRadius="8" Padding="8">
+            <ListBox ItemsSource="{ReflectionBinding Devices}" Background="Transparent"
+                    DoubleTapped="DevicesList_DoubleTapped"
+                    Foreground="#e2e8f0">
+              <ListBox.ItemTemplate>
+                <DataTemplate>
+                  <views:DeviceCard Device="{ReflectionBinding}"/>
+                </DataTemplate>
+              </ListBox.ItemTemplate>
+            </ListBox>
+          </Border>
+          <Border Grid.Column="1" Background="#18263b" CornerRadius="8" Padding="8" Margin="12,0,0,0">
+            <StackPanel>
+              <TextBlock Text="报警记录" FontWeight="Bold" Foreground="#f87171" Margin="0,0,0,8"/>
+              <ListBox ItemsSource="{ReflectionBinding AlarmLogs}" MaxHeight="150" Background="Transparent">
+                <ListBox.ItemTemplate>
+                  <DataTemplate>
+                    <TextBlock Text="{ReflectionBinding Text}" Foreground="#fca5a5" FontSize="12"/>
+                  </DataTemplate>
+                </ListBox.ItemTemplate>
+              </ListBox>
+            </StackPanel>
+          </Border>
+        </Grid>
       </Grid>
     </Grid>
 

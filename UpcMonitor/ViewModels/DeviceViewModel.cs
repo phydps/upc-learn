@@ -11,6 +11,8 @@ using UpcMonitor.Models;
 using System.Linq;
 using UpcMonitor.Services;
 using System.IO;
+using System.Text.Json;
+using System.Text.Encodings.Web;
 
 namespace UpcMonitor.ViewModels;
 
@@ -24,7 +26,9 @@ public class DeviceViewModel : INotifyPropertyChanged
   // private readonly DeviceService _deviceService = new();
   // private readonly DeviceService _deviceService = new(
   //   Path.Combine(AppContext.BaseDirectory, "Config", "device.json"));//读取配置文件
-
+  
+  //记录每台设备上一次的状态，用于检测“从正常到报警”的瞬间
+  private readonly Dictionary<int,string> _lastStatus = new(); 
   private readonly Random _rnd = new();
 
   private readonly Device _device = new Device
@@ -58,6 +62,7 @@ public class DeviceViewModel : INotifyPropertyChanged
   }
 
   public ObservableCollection<Device> Devices => _deviceService.Devices;
+  public ObservableCollection<AlarmRecord> AlarmLogs { get; } = new();//警报记录日志
   public ObservableCollection<double> TemperatureHistory { get; } = new();
   public ObservableCollection<double> DetectorHistory { get; } = new();
   public ISeries[] Series { get; set; } = Array.Empty<ISeries>();
@@ -80,7 +85,7 @@ public class DeviceViewModel : INotifyPropertyChanged
   public DeviceViewModel()
   {
     _deviceService = new DeviceService(Path.Combine(AppContext.BaseDirectory, "Config", "device.json"), _modbusService);
-    
+
     HeatUpCommand = new RelayCommand(() => Temperature += 5, () => Temperature < 100);
     CoolDownCommand = new RelayCommand(() => Temperature -= 5, () => Temperature > 0);
     StartCommand = new RelayCommand(() => Status = "运行中");
@@ -117,6 +122,7 @@ public class DeviceViewModel : INotifyPropertyChanged
       device.Pressure = Math.Round(5 + _rnd.NextDouble() * 10, 1);       // 5~15
       device.Status = _alarmService.IsAlarm(device) ? "报警" : "运行中";      // ← Day14 的阈值
       // Console.WriteLine($"Devices[{device.Id}]: {device}");
+      LogAlarmIfNew(device);//调用 报警日志记录方法
     }
     TemperatureHistory.Add(Devices[0].Temperature);       // 图表读真实设备数据
     if(TemperatureHistory.Count > 30) TemperatureHistory.RemoveAt(0); 
@@ -179,4 +185,37 @@ public class DeviceViewModel : INotifyPropertyChanged
 
   protected void OnPropertyChanged([CallerMemberName] string? name = null)
       => PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(name));
+  
+  //新建报警日志 
+  private void LogAlarmIfNew(Device d)
+  {
+    _lastStatus.TryGetValue(d.Id, out string? prev);
+    if(d.Status == "报警" && prev != "报警")
+    {
+      var record = new AlarmRecord
+      {
+        Time = DateTime.Now,
+        DeviceName = d.Name,
+        Temperature = d.Temperature
+      };
+      AlarmLogs.Insert(0,record);//记录日志在最前面
+      if (AlarmLogs.Count > 50) AlarmLogs.RemoveAt(AlarmLogs.Count - 1);
+
+      SaveAlarmLogs();//日志存盘
+    }
+    _lastStatus[d.Id] = d.Status;
+  }
+  private void SaveAlarmLogs()
+  {
+    try
+    {
+      var path = Path.Combine(AppContext.BaseDirectory,"Logs","alarms.json");
+      Directory.CreateDirectory(Path.GetDirectoryName(path)!);
+      File.WriteAllText(path,JsonSerializer.Serialize(AlarmLogs,new JsonSerializerOptions{WriteIndented = true, Encoder = JavaScriptEncoder.UnsafeRelaxedJsonEscaping}));
+    }
+    catch (Exception ex)
+    {     
+      Console.WriteLine($"保存报警日志失败：{ex.Message}");
+    }
+  }
 }
