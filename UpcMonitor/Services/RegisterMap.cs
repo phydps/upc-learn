@@ -29,6 +29,9 @@ public class RegisterMap
       _registers[b] = (ushort)(600 + _rnd.Next(0, 1601));  // 温度 60.0~220.0 → 600~2200
       _registers[b + 1] = (ushort)(50 + _rnd.Next(0, 101));   // 压力 5.0~15.0  → 50~150
     }
-    Console.WriteLine($"_registers {_registers[0]}  {_registers[1]}");
+    // Console.WriteLine($"寄存器数组：{string.Join(", ", _registers)}");
+
+    // for (int i = 0; i < _registers.Length; i++)
+    //   Console.WriteLine($"  寄存器[{i}] = {_registers[i]}");
   }
 }

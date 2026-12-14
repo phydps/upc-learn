@@ -18,10 +18,12 @@ public class DeviceViewModel : INotifyPropertyChanged
 {
   public event PropertyChangedEventHandler? PropertyChanged;
 
+  private readonly ModbusService _modbusService = new("127.0.0.1",5020);
+  private readonly DeviceService _deviceService;
   private readonly AlarmService _alarmService = new();
   // private readonly DeviceService _deviceService = new();
-  private readonly DeviceService _deviceService = new(
-    Path.Combine(AppContext.BaseDirectory, "Config", "device.json"));//读取配置文件
+  // private readonly DeviceService _deviceService = new(
+  //   Path.Combine(AppContext.BaseDirectory, "Config", "device.json"));//读取配置文件
 
   private readonly Random _rnd = new();
 
@@ -77,6 +79,8 @@ public class DeviceViewModel : INotifyPropertyChanged
 
   public DeviceViewModel()
   {
+    _deviceService = new DeviceService(Path.Combine(AppContext.BaseDirectory, "Config", "device.json"), _modbusService);
+    
     HeatUpCommand = new RelayCommand(() => Temperature += 5, () => Temperature < 100);
     CoolDownCommand = new RelayCommand(() => Temperature -= 5, () => Temperature > 0);
     StartCommand = new RelayCommand(() => Status = "运行中");
