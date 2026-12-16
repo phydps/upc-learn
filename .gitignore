@@ -3,3 +3,17 @@
 **/[Oo]bj/
 
 .vscode/settings.json
+
+# .NET 编译产物
+bin/
+obj/
+*.user
+*.suo
+
+# IDE
+.vs/
+.idea/
+*.DotSettings.user
+
+# macOS
+.DS_Store

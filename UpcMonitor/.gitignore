@@ -1,0 +1,16 @@
+# .NET 编译产物
+bin/
+obj/
+*.user
+*.suo
+
+# 运行生成的数据
+Logs/
+
+# IDE
+.vs/
+.idea/
+*.DotSettings.user
+
+# macOS
+.DS_Store
