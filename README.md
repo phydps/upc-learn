@@ -51,4 +51,6 @@ cd UpcMonitor && dotnet run
 > macOS 注意：`Program.cs` 中启用了 `OverlayPopups = true` 以规避 ComboBox 弹窗崩溃问题。
 
 ## 演示截图
-
+![设备监控主界面](docs/home.png)
+![历史曲线回放](docs/history.png)
+![详情弹窗](docs/detail.png)

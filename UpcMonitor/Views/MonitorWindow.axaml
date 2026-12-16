@@ -76,7 +76,7 @@
     <Border Grid.Row="2" Background="#18263b" CornerRadius="8" Padding="12,8" Margin="0,12,0,0">
       <DockPanel>
         <TextBlock Text="● 通信已连接  Modbus TCP 192.168.1.10:502" DockPanel.Dock="Left" Foreground="#4ade80"/>
-        <TextBlock Text="UpcMonitor · Day29 作品" DockPanel.Dock="Right" HorizontalAlignment="Right" Foreground="#94a3b8"/>
+        <TextBlock Text="UpcMonitor v1.0 · Modbus TCP HMI" DockPanel.Dock="Right" HorizontalAlignment="Right" Foreground="#94a3b8"/>
       </DockPanel>
     </Border>
   </Grid>
