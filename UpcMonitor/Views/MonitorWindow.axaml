@@ -21,6 +21,7 @@
           <Button Content="▶ 启动" Command="{ReflectionBinding StartCommand}" Background="#0284c7" Foreground="White"/>
           <Button Content="■ 停止" Command="{ReflectionBinding StopCommand}"/>
           <Button Content="↺ 复位" Command="{ReflectionBinding ResetCommand}"/>
+          <Button Content="📈 历史" Click="OpenHistory_Click" Margin="16,0,0,0"/>
           <Button Content="{ReflectionBinding CollectButtonText}" Command="{ReflectionBinding ToggleCollectCommand}" Background="#059669" Foreground="White" Margin="16,0,0,0"/>
         </StackPanel>
       </DockPanel>

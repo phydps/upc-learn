@@ -63,11 +63,18 @@ public class DeviceViewModel : INotifyPropertyChanged
 
   public ObservableCollection<Device> Devices => _deviceService.Devices;
   public ObservableCollection<AlarmRecord> AlarmLogs { get; } = new();//警报记录日志
-  public ObservableCollection<double> TemperatureHistory { get; } = new();
-  public ObservableCollection<double> DetectorHistory { get; } = new();
+  public ObservableCollection<HistoryPoint> History = new();//历史记录
+  public ObservableCollection<double> TemperatureHistory { get; } = new();//实时温度曲线（A-01）
+  public ObservableCollection<double> DetectorHistory { get; } = new();//实时温度曲线（B-01）
+  // 历史曲线专门用的两个集合（和实时曲线 TemperatureHistory、DetectorHistory 分开）
+  public ObservableCollection<double> HistoryA01 {get;} = new();
+  public ObservableCollection<double> HistoryB01 {get;} = new();
+  
   public ISeries[] Series { get; set; } = Array.Empty<ISeries>();
   public ISeries[] MultiSeries { get; set; } = Array.Empty<ISeries>();
   public ISeries[] PieSeries { get; set; } = Array.Empty<ISeries>();
+  public ISeries[] HistorySeries { get; set; } = Array.Empty<ISeries>();//历史曲线
+
 
   public RelayCommand HeatUpCommand { get; }
   public RelayCommand CoolDownCommand { get; }
@@ -93,6 +100,66 @@ public class DeviceViewModel : INotifyPropertyChanged
     ResetCommand = new RelayCommand(() => Status = "系统就绪");
     ToggleCollectCommand = new RelayCommand(ToggleCollect);
     InitCharts();
+    // 加载历史数据曲线
+    LoadHistory();
+  }
+
+  //历史温度存储逻辑
+  private void AppendHistory()
+  {
+    var point = new HistoryPoint
+    {
+      Time = DateTime.Now,
+      A01 = Devices[0].Temperature,
+      A02 = Devices[1].Temperature,
+      B01 = Devices[2].Temperature,
+      B02 = Devices[3].Temperature,
+    };
+    History.Add(point);
+    HistoryA01.Add(point.A01);
+    HistoryB01.Add(point.B01);
+    if(History.Count > 200)
+    {
+      History.RemoveAt(0);
+      HistoryA01.RemoveAt(0);
+      HistoryB01.RemoveAt(0);
+    }
+    // 每 10 条存一次盘
+    if (History.Count % 10 == 0) SaveHistory();
+  } 
+  private void SaveHistory()
+  {
+    try
+    {
+      var path = Path.Combine(AppContext.BaseDirectory,"Logs","history.json");
+      Directory.CreateDirectory(Path.GetDirectoryName(path)!);
+      File.WriteAllText(path,JsonSerializer.Serialize(History,new JsonSerializerOptions{WriteIndented = true, Encoder = JavaScriptEncoder.UnsafeRelaxedJsonEscaping}));
+    }
+    catch (Exception ex)
+    {
+      Console.WriteLine($"存历史失败：{ex.Message}");
+    }
+  }
+  // 加载历史数据json
+  public void LoadHistory()
+  {
+    try
+    {
+      var path = Path.Combine(AppContext.BaseDirectory, "Logs", "history.json");
+      if (!File.Exists(path)) return;
+      var list = JsonSerializer.Deserialize<List<HistoryPoint>>(File.ReadAllText(path));
+      if(list == null) return;
+      foreach(var i in list)
+      {
+        History.Add(i);
+        HistoryA01.Add(i.A01);
+        HistoryB01.Add(i.B01);
+      }
+    }
+    catch (Exception ex)
+    {
+      Console.WriteLine($"读取历史失败：{ex.Message}");
+    }
   }
 
   private void ToggleCollect()
@@ -128,6 +195,7 @@ public class DeviceViewModel : INotifyPropertyChanged
     if(TemperatureHistory.Count > 30) TemperatureHistory.RemoveAt(0); 
     DetectorHistory.Add(Devices[2].Temperature);   
     if(DetectorHistory.Count > 30) DetectorHistory.RemoveAt(0);
+    AppendHistory();
     OnPropertyChanged(nameof(AlarmCount));
   }
 
@@ -170,6 +238,21 @@ public class DeviceViewModel : INotifyPropertyChanged
       new PieSeries<double> { Name = "已停止", Values = new double[] { 1 }, Fill = new SolidColorPaint(SKColors.SlateGray) }
     };
 
+    //加载历史数据曲线
+    HistorySeries = new ISeries[]
+    {
+      new LineSeries<double>
+      {
+        Name = "A-01 历史", Values = HistoryA01, Fill = null,
+        Stroke = new SolidColorPaint(SKColors.CornflowerBlue, 2), GeometrySize = 0
+      },
+      new LineSeries<double>
+      {
+        Name = "B-01 历史", Values = HistoryB01, Fill = null,
+        Stroke = new SolidColorPaint(SKColors.CornflowerBlue, 2), GeometrySize = 0
+      },
+      
+    };
     // 绘图合并到Collect_Tick
     // var timer = new DispatcherTimer { Interval = TimeSpan.FromSeconds(1) };
     // timer.Tick += (_, _) =>

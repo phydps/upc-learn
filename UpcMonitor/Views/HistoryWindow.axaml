@@ -1,0 +1,15 @@
+<Window xmlns="https://github.com/avaloniaui"
+  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+  xmlns:lvc="using:LiveChartsCore.SkiaSharpView.Avalonia"
+  x:Class="UpcMonitor.Views.HistoryWindow"
+  Title="历史曲线回放" Width="900" Height="500"
+  WindowStartupLocation="CenterOwner" Background="#0f1724"
+>
+  <Grid RowDefinitions="Auto,*" Margin="16">
+    <TextBlock Grid.Row="0" Text="历史温度曲线（每 2 秒一个点，最多 200 点，可跨重启回看）"
+               FontSize="16" FontWeight="Bold" Foreground="#e2e8f0" Margin="0,0,0,12"/>
+    <Border Grid.Row="1" Background="#18263b" CornerRadius="8" Padding="12">
+      <lvc:CartesianChart Series="{ReflectionBinding HistorySeries}" AnimationsSpeed="0:0:0.2"/>
+    </Border>
+  </Grid>
+</Window>

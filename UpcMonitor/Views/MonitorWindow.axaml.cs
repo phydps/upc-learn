@@ -21,4 +21,9 @@ public partial class MonitorWindow : Window
       detail.Show(this);
     }
   }
+
+  private void OpenHistory_Click(object? sender, Avalonia.Interactivity.RoutedEventArgs e)
+  {
+    new HistoryWindow((ViewModels.DeviceViewModel)DataContext!).Show(this);
+  }
 }
