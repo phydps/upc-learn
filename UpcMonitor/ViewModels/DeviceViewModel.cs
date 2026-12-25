@@ -23,6 +23,8 @@ public class DeviceViewModel : INotifyPropertyChanged
   private readonly ModbusService _modbusService = new("127.0.0.1",5020);
   private readonly DeviceService _deviceService;
   private readonly AlarmService _alarmService = new();
+  private readonly HistoryRepository _historyRepo;
+
   // private readonly DeviceService _deviceService = new();
   // private readonly DeviceService _deviceService = new(
   //   Path.Combine(AppContext.BaseDirectory, "Config", "device.json"));//读取配置文件
@@ -92,6 +94,11 @@ public class DeviceViewModel : INotifyPropertyChanged
   public DeviceViewModel()
   {
     _deviceService = new DeviceService(Path.Combine(AppContext.BaseDirectory, "Config", "device.json"), _modbusService);
+    // (读取本地历史数据json文件并写入数据库)
+    var logPath = Path.Combine(AppContext.BaseDirectory, "Logs");
+    var dbPath = Path.Combine(logPath,"history.db");
+    _historyRepo = new HistoryRepository(dbPath);
+    _historyRepo.MigrateFromJson(Path.Combine(logPath, "history.json"), dbPath);
 
     HeatUpCommand = new RelayCommand(() => Temperature += 5, () => Temperature < 100);
     CoolDownCommand = new RelayCommand(() => Temperature -= 5, () => Temperature > 0);
@@ -124,31 +131,42 @@ public class DeviceViewModel : INotifyPropertyChanged
       HistoryA01.RemoveAt(0);
       HistoryB01.RemoveAt(0);
     }
-    // 每 10 条存一次盘
-    if (History.Count % 10 == 0) SaveHistory();
+    // 每 10 条存一次盘 
+    // if (History.Count % 10 == 0) SaveHistory();
+    // 每条采集点直接入库（SQLite 单条插入成本极低，不丢数据）
+    _historyRepo.Insert(point);
   } 
-  private void SaveHistory()
-  {
-    try
-    {
-      var path = Path.Combine(AppContext.BaseDirectory,"Logs","history.json");
-      Directory.CreateDirectory(Path.GetDirectoryName(path)!);
-      File.WriteAllText(path,JsonSerializer.Serialize(History,new JsonSerializerOptions{WriteIndented = true, Encoder = JavaScriptEncoder.UnsafeRelaxedJsonEscaping}));
-    }
-    catch (Exception ex)
-    {
-      Console.WriteLine($"存历史失败：{ex.Message}");
-    }
-  }
-  // 加载历史数据json
+  // SaveHistory已弃用
+  // private void SaveHistory()
+  // {
+  //   try
+  //   {
+  //     var path = Path.Combine(AppContext.BaseDirectory,"Logs","history.json");
+  //     Directory.CreateDirectory(Path.GetDirectoryName(path)!);
+  //     File.WriteAllText(path,JsonSerializer.Serialize(History,new JsonSerializerOptions{WriteIndented = true, Encoder = JavaScriptEncoder.UnsafeRelaxedJsonEscaping}));
+  //   }
+  //   catch (Exception ex)
+  //   {
+  //     Console.WriteLine($"存历史失败：{ex.Message}");
+  //   }
+  // }
+  // 加载历史数据json（改 读json文件取数，为从数据库读取）
   public void LoadHistory()
   {
     try
     {
-      var path = Path.Combine(AppContext.BaseDirectory, "Logs", "history.json");
-      if (!File.Exists(path)) return;
-      var list = JsonSerializer.Deserialize<List<HistoryPoint>>(File.ReadAllText(path));
-      if(list == null) return;
+      // var path = Path.Combine(AppContext.BaseDirectory, "Logs", "history.json");
+      // if (!File.Exists(path)) return;
+      // var list = JsonSerializer.Deserialize<List<HistoryPoint>>(File.ReadAllText(path));
+      // if(list == null) return;
+      // foreach(var i in list)
+      // {
+      //   History.Add(i);
+      //   HistoryA01.Add(i.A01);
+      //   HistoryB01.Add(i.B01);
+      // }
+      // 从数据库读取最近 200 条
+      var list = _historyRepo.LoadRecent(200);
       foreach(var i in list)
       {
         History.Add(i);
