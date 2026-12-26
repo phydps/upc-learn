@@ -7,9 +7,9 @@ using System.Collections.Generic;
 using System.Globalization;
 using System.IO;
 using System.Text.Json;
-
 using UpcMonitor.Models;
 
+namespace UpcMonitor.Services;
 public class HistoryRepository
 {
   private readonly string _connStr;
@@ -38,6 +38,12 @@ public class HistoryRepository
         A02 REAL NOT NULL,
         B01 REAL NOT NULL,
         B02 REAL NOT NULL
+      );
+      CREATE TABLE IF NOT EXISTS AlarmData (
+        Id INTEGER PRIMARY KEY AUTOINCREMENT,
+        RecordedAt TEXT NOT NULL,
+        DeviceName TEXT NOT NULL,
+        Temperature REAL NOT NULL
       );";
     cmd.ExecuteNonQuery();
   }
@@ -158,13 +164,96 @@ public class HistoryRepository
     return Convert.ToInt32(cmd.ExecuteScalar());
   }
 
+  public int CountHistory()
+  {
+    using var conn = Open();
+    using var cmd = conn.CreateCommand();
+    cmd.CommandText = "SELECT COUNT(*) FROM HistoryData;";
+    return Convert.ToInt32(cmd.ExecuteScalar());
+  }
+
   public void PrintStats()
   {
     using var conn = Open();
     using var cmd = conn.CreateCommand();
-    cmd.CommandText = "SELECT AVG(A01), AVG(A02), AVG(B01), AVG(B02), MAX(A01) FROM HistoryData;";
+    cmd.CommandText = "SELECT AVG(A01), AVG(B01), MAX(A01) FROM HistoryData;";
     using var reader = cmd.ExecuteReader();
     if (reader.Read() && reader.GetValue(0) != DBNull.Value)
-      Console.WriteLine($"[统计] 共 {Count()} 条 | 平均 A01={reader.GetDouble(0):F1} A02={reader.GetDouble(1):F1} B01={reader.GetDouble(2):F1} B02={reader.GetDouble(3):F1} | A01 最高={reader.GetDouble(4):F1}");
+      Console.WriteLine($"[统计] 历史 {CountHistory()} 条 | A01 平均={reader.GetDouble(0):F1} 最高={reader.GetDouble(2):F1} | B01 平均={reader.GetDouble(1):F1} | 报警 {CountAlarms()} 条");
   }
+
+  //报警记录
+  public void InsertAlarm(AlarmRecord r)
+  {
+    using var conn = Open();
+    using var cmd = conn.CreateCommand();
+    cmd.CommandText = @"INSERT INTO AlarmData (RecordedAt, DeviceName, Temperature) values (@time, @device, @temp);";
+    cmd.Parameters.AddWithValue("@time", r.Time.ToString("yyyy-MM-dd HH:mm:ss",CultureInfo.InvariantCulture));
+    cmd.Parameters.AddWithValue("@device", r.DeviceName);
+    cmd.Parameters.AddWithValue("@temp", r.Temperature);
+    cmd.ExecuteNonQuery();
+  }
+  
+  // 批量插入报警记录
+  public void InsertAlarmsBatch(List<AlarmRecord> records)
+  {
+    using var conn = Open();
+    using var tx = conn.BeginTransaction();
+    try
+    {
+      foreach(var r in records)
+      {
+        using var cmd = conn.CreateCommand();
+        cmd.Transaction = tx;
+        cmd.CommandText =@"INSERT INTO AlarmData (RecordedAt, DeviceName, Temperature) VALUES (@time, @name, @temp);";
+        cmd.Parameters.AddWithValue("@time", r.Time.ToString("yyyy-MM-dd HH:mm:ss",CultureInfo.InvariantCulture));
+        cmd.Parameters.AddWithValue("@name", r.DeviceName);
+        cmd.Parameters.AddWithValue("@temp", r.Temperature);
+        cmd.ExecuteNonQuery();
+      }
+      tx.Commit();
+    }
+    catch (System.Exception)
+    {
+      tx.Rollback();
+      throw;
+    }
+  }
+
+  // 加载前 limit 条报警记录
+  public List<AlarmRecord> LoadAlarms(int limit=50)
+  {
+    var list = new List<AlarmRecord>();
+    using var conn = Open();
+    using var cmd = conn.CreateCommand();
+    cmd.CommandText = @"SELECT RecordedAt, DeviceName, Temperature FROM AlarmData ORDER BY Id DESC LIMIT @limit;";
+    cmd.Parameters.AddWithValue("@limit", limit);
+    using var reader = cmd.ExecuteReader();
+    while (reader.Read())
+      list.Add(new AlarmRecord {
+        Time = DateTime.ParseExact(reader.GetString(0), "yyyy-MM-dd HH:mm:ss", CultureInfo.InvariantCulture),
+        DeviceName = reader.GetString(1),
+        Temperature = reader.GetDouble(2)
+      });
+    return list;
+  }
+
+  // 首次运行把旧 alarm.json 一次性迁移进库（事务）
+  public void MigrateAlarmsFromJson(string jsonPath)
+  {
+    if (CountAlarms() > 0 || !File.Exists(jsonPath)) return;
+    var old = JsonSerializer.Deserialize<List<AlarmRecord>>(File.ReadAllText(jsonPath));
+    if (old is null || old.Count == 0) return;
+    InsertAlarmsBatch(old);
+    Console.WriteLine($"[迁移] 已从 alarms.json 导入 {old.Count} 条报警记录");
+  }
+
+  public int CountAlarms()
+  {
+    using var conn = Open();
+    using var cmd = conn.CreateCommand();
+    cmd.CommandText = "SELECT COUNT(*) FROM AlarmData;";
+    return Convert.ToInt32(cmd.ExecuteScalar());
+  }
+
 }

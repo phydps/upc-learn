@@ -99,6 +99,8 @@ public class DeviceViewModel : INotifyPropertyChanged
     var dbPath = Path.Combine(logPath,"history.db");
     _historyRepo = new HistoryRepository(dbPath);
     _historyRepo.MigrateFromJson(Path.Combine(logPath, "history.json"), dbPath);
+    _historyRepo.MigrateAlarmsFromJson(Path.Combine(logPath, "alarms.json"));
+
 
     HeatUpCommand = new RelayCommand(() => Temperature += 5, () => Temperature < 100);
     CoolDownCommand = new RelayCommand(() => Temperature -= 5, () => Temperature > 0);
@@ -173,6 +175,9 @@ public class DeviceViewModel : INotifyPropertyChanged
         HistoryA01.Add(i.A01);
         HistoryB01.Add(i.B01);
       }
+      // 加载报警日志最近 50 条
+      foreach (var a in _historyRepo.LoadAlarms(50))
+        AlarmLogs.Add(a);
     }
     catch (Exception ex)
     {
@@ -287,7 +292,7 @@ public class DeviceViewModel : INotifyPropertyChanged
   protected void OnPropertyChanged([CallerMemberName] string? name = null)
       => PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(name));
   
-  //新建报警日志 
+  //新建报警日志
   private void LogAlarmIfNew(Device d)
   {
     _lastStatus.TryGetValue(d.Id, out string? prev);
@@ -302,7 +307,8 @@ public class DeviceViewModel : INotifyPropertyChanged
       AlarmLogs.Insert(0,record);//记录日志在最前面
       if (AlarmLogs.Count > 50) AlarmLogs.RemoveAt(AlarmLogs.Count - 1);
 
-      SaveAlarmLogs();//日志存盘
+      // SaveAlarmLogs();//日志存盘（改为存数据库）
+      _historyRepo.InsertAlarm(record);
     }
     _lastStatus[d.Id] = d.Status;
   }
